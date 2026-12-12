@@ -159,6 +159,7 @@
                       (plump:get-attribute variant-node "type")))
            (calendars (funcall parse-calendar root)))
       (values `((language . ,language)
+                (:formatter-data . ,(chronogram-supplemental:formatter-data root))
                 ,@(when script
                     `((script . ,script)))
                 ,@(when territory

@@ -8,31 +8,37 @@
   :components ((:file "chronogram"))
   :in-order-to ((test-op (test-op "chronogram/test"))))
 
+(asdf:defsystem #:chronogram/format
+  :description "Resolved CLDR calendar and supplemental data"
+  :depends-on (#:chronogram)
+  :components ((:file "format") (:static-file "chronogram-dist/supplemental/supplemental.sexp")))
+
 (asdf:defsystem #:chronogram/cldr-parser
   :depends-on (#:alexandria
                #:esrap
                #:plump
                #:clss)
-  :components ((:file "chronogram-cldr-parser")))
+  :serial t
+  :components ((:file "supplemental") (:file "chronogram-cldr-parser")))
 
 (asdf:defsystem #:chronogram/test
-  :depends-on (#:chronogram
+  :depends-on (#:chronogram/format
                #:chronogram/cldr-parser
                #:fiveam)
   :components ((:file "chronogram-test"))
-  :perform (test-op (o c) (symbol-call :fiveam '#:run! :chronogram)))
+  :perform (test-op (o c)
+             (unless (symbol-call :fiveam '#:run! :chronogram)
+               (error "The Chronogram test suite failed."))))
 
 (asdf:defsystem #:chronogram/make-dist
-  :depends-on (#:dexador
-               #:zip
-               #:chronogram/cldr-parser)
+  :depends-on (#:chronogram/cldr-parser)
   :components ((:file "chronogram-dist"))
   :build-operation "program-op"
   :build-pathname "make-chronogram-dist"
   :entry-point "chronogram-dist:make-dist")
 
 (asdf:defsystem #:chronogram/*
-  :depends-on (#:chronogram
+  :depends-on (#:chronogram/format
                #:chronogram/cldr-parser
                #:chronogram/test
                #:chronogram/make-dist))

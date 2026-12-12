@@ -37,6 +37,7 @@
                                               cldr-dir))))
     (unless cldr-submodule-available
       (error "cldr-staging submodule not checked out"))
+    (chronogram-supplemental:build (merge-pathnames "supplemental/" dist-dir))
     (ensure-directories-exist dist-dir)
     (loop :with cldr-dir
             := (asdf:system-relative-pathname system "cldr-staging/")
