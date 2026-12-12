@@ -1,0 +1,1 @@
+((LANGUAGE . "mua") (:FORMATTER-DATA) (TERRITORY . "CM"))

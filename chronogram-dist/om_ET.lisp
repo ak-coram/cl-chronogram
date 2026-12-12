@@ -1,0 +1,1 @@
+((LANGUAGE . "om") (:FORMATTER-DATA) (TERRITORY . "ET"))

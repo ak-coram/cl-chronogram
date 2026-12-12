@@ -1,0 +1,1 @@
+((LANGUAGE . "kxv") (:FORMATTER-DATA) (SCRIPT . "Deva") (TERRITORY . "IN"))

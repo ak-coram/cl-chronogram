@@ -1,0 +1,1 @@
+((LANGUAGE . "dua") (:FORMATTER-DATA) (TERRITORY . "CM"))

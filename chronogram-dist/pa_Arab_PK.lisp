@@ -1,0 +1,1 @@
+((LANGUAGE . "pa") (:FORMATTER-DATA) (SCRIPT . "Arab") (TERRITORY . "PK"))

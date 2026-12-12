@@ -1,0 +1,1 @@
+((LANGUAGE . "asa") (:FORMATTER-DATA) (TERRITORY . "TZ"))

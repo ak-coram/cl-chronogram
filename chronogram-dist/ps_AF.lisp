@@ -1,0 +1,1 @@
+((LANGUAGE . "ps") (:FORMATTER-DATA) (TERRITORY . "AF"))

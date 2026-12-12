@@ -1,0 +1,1 @@
+((LANGUAGE . "syr") (:FORMATTER-DATA) (TERRITORY . "IQ"))

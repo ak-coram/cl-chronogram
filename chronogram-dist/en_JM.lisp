@@ -1,0 +1,7 @@
+((LANGUAGE . "en")
+ (:FORMATTER-DATA ("calendar-skeleton/generic/Md" "d/M")
+  ("calendar-skeleton/generic/yyyyMEd" "E, d/M/y G") ("skeleton/Md" "d/M")
+  ("skeleton/MEd" "E, d/M") ("skeleton/yMEd" "E, d/M/y"))
+ (TERRITORY . "JM")
+ (CALENDARS (GREGORIAN (DATE-FORMATS (SHORT (PATTERN . "d/M/yy"))))
+  (GENERIC (DATE-FORMATS (SHORT (PATTERN . "d/M/y GGGGG"))))))

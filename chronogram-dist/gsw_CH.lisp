@@ -1,0 +1,1 @@
+((LANGUAGE . "gsw") (:FORMATTER-DATA) (TERRITORY . "CH"))

@@ -1,0 +1,1 @@
+((LANGUAGE . "ksh") (:FORMATTER-DATA) (TERRITORY . "DE"))

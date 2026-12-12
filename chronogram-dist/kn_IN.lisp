@@ -1,0 +1,1 @@
+((LANGUAGE . "kn") (:FORMATTER-DATA) (TERRITORY . "IN"))

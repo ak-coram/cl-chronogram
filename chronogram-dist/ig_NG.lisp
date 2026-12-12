@@ -1,0 +1,1 @@
+((LANGUAGE . "ig") (:FORMATTER-DATA) (TERRITORY . "NG"))

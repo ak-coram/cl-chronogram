@@ -1,0 +1,1 @@
+((LANGUAGE . "ar") (:FORMATTER-DATA) (TERRITORY . "001"))

@@ -1,0 +1,1 @@
+((LANGUAGE . "ak") (:FORMATTER-DATA) (TERRITORY . "GH"))

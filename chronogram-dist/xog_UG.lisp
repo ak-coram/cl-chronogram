@@ -1,0 +1,1 @@
+((LANGUAGE . "xog") (:FORMATTER-DATA) (TERRITORY . "UG"))

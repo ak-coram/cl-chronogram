@@ -1,0 +1,1 @@
+((LANGUAGE . "twq") (:FORMATTER-DATA) (TERRITORY . "NE"))

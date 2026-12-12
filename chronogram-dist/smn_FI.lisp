@@ -1,0 +1,1 @@
+((LANGUAGE . "smn") (:FORMATTER-DATA) (TERRITORY . "FI"))

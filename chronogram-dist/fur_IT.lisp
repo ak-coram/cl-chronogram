@@ -1,0 +1,1 @@
+((LANGUAGE . "fur") (:FORMATTER-DATA) (TERRITORY . "IT"))

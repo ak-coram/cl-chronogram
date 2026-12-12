@@ -1,0 +1,1 @@
+((LANGUAGE . "se") (:FORMATTER-DATA) (TERRITORY . "NO"))

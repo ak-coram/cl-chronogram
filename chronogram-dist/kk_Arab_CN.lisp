@@ -1,0 +1,1 @@
+((LANGUAGE . "kk") (:FORMATTER-DATA) (SCRIPT . "Arab") (TERRITORY . "CN"))

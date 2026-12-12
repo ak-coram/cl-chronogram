@@ -1,0 +1,1 @@
+((LANGUAGE . "vi") (:FORMATTER-DATA) (TERRITORY . "VN"))

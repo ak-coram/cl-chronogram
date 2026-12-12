@@ -1,0 +1,1 @@
+((LANGUAGE . "vun") (:FORMATTER-DATA) (TERRITORY . "TZ"))

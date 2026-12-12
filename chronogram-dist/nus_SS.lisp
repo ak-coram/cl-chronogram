@@ -1,0 +1,1 @@
+((LANGUAGE . "nus") (:FORMATTER-DATA) (TERRITORY . "SS"))

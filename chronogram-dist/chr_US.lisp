@@ -1,0 +1,1 @@
+((LANGUAGE . "chr") (:FORMATTER-DATA) (TERRITORY . "US"))

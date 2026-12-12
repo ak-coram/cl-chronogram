@@ -1,0 +1,133 @@
+((LANGUAGE . "mt")
+ (:FORMATTER-DATA ("calendar-name/buddhist" "Kalendarju Buddist")
+  ("calendar-name/chinese" "Kalendarju Ċiniż")
+  ("calendar-name/coptic" "Kalendarju Koptiku")
+  ("calendar-name/dangi" "Kalendarju Dangi")
+  ("calendar-name/ethiopic" "Kalendarju Etjopiku")
+  ("calendar-name/gregorian" "Kalendarju Gregorjan")
+  ("calendar-name/hebrew" "Kalendarju Ebrajk")
+  ("calendar-name/islamic" "Kalendarju Iżlamiku")
+  ("calendar-name/islamic-civil" "Kalendarju Islamiku-Ċivili")
+  ("calendar-name/iso8601" "Kalendarju ISO-8601")
+  ("calendar-name/japanese" "Kalendarju Ġappuniż")
+  ("zone-names"
+   (("zone" "Etc/UTC" "long" "standard" "Ħin Universali Koordinat")
+    ("zone" "Etc/UTC" "short" "standard" "ĦUK")
+    ("metazone" "Europe_Central" "long" "standard"
+     "Ħin Ċentrali Ewropew Standard")
+    ("metazone" "Europe_Central" "long" "daylight"
+     "Ħin Ċentrali Ewropew tas-Sajf")
+    ("metazone" "Europe_Central" "long" "generic" "Ħin Ċentrali Ewropew")
+    ("metazone" "Europe_Central" "short" "standard" "CET")
+    ("metazone" "Europe_Central" "short" "daylight" "CEST")
+    ("metazone" "Europe_Central" "short" "generic" "CET")
+    ("metazone" "Europe_Eastern" "short" "standard" "EET")
+    ("metazone" "Europe_Eastern" "short" "daylight" "EEST")
+    ("metazone" "Europe_Eastern" "short" "generic" "EET")
+    ("metazone" "Europe_Western" "short" "standard" "WET")
+    ("metazone" "Europe_Western" "short" "daylight" "WEST")
+    ("metazone" "Europe_Western" "short" "generic" "WET")
+    ("metazone" "GMT" "long" "standard" "Greenwich Mean Time")
+    ("metazone" "GMT" "short" "standard" "GMT")))
+  ("field-name/year" "Sena") ("field-name/year-short" "Sn")
+  ("field-name/year-narrow" "Sena") ("field-name/quarter" "kwart")
+  ("field-name/quarter-short" "kwrt")
+  ("field-name/quarter-narrow"
+   "l-ewwel kwart tas-sena, it-tieni kwart tas-sena, it-tielet kwart tas-sena, ir-raba’ kwart tas-sena")
+  ("field-name/month" "xahar") ("field-name/month-short" "Xahar")
+  ("field-name/week" "ġimgħa") ("field-name/week-short" "ġm")
+  ("field-name/week-narrow" "Ġimgħa")
+  ("field-name/weekOfMonth" "ġimgħa tax-xahar") ("field-name/day" "jum")
+  ("field-name/day-short" "Jum") ("field-name/dayOfYear" "jum tas-sena")
+  ("field-name/weekday" "jum tal-ġimgħa")
+  ("field-name/weekdayOfMonth" "jum tax-xahar")
+  ("field-name/weekdayOfMonth-narrow" "Weekday Of Month")
+  ("field-name/dayperiod" "AM/PM") ("field-name/hour" "siegħa")
+  ("field-name/minute" "minuta") ("field-name/minute-short" "min.")
+  ("field-name/minute-narrow" "m") ("field-name/second" "sekonda")
+  ("field-name/second-short" "sek.") ("field-name/second-narrow" "s")
+  ("field-name/zone" "żona tal-ħin") ("field-name/zone-short" "żona")
+  ("calendar-skeleton/generic/MEd" "E, M/d")
+  ("calendar-skeleton/generic/MMMEd" "E, d 'ta'’ MMM")
+  ("calendar-skeleton/generic/MMMMd" "d 'ta'’ MMMM")
+  ("calendar-skeleton/generic/yMMMM" "MMMM y")
+  ("calendar-skeleton/generic/yyyyMd" "GGGGG dd-MM-y")
+  ("calendar-skeleton/generic/yyyyMEd" "GGGGG E, dd-MM-y")
+  ("calendar-skeleton/generic/yyyyMMM" "GGGGG MMM y")
+  ("calendar-skeleton/generic/yyyyMMMd" "GGGGG dd MMM y")
+  ("calendar-skeleton/generic/yyyyMMMEd" "GGGGG E, dd MMM y")
+  ("calendar-skeleton/generic/yyyyMMMM" "GGGGG MMMM y")
+  ("skeleton/Ehm" "E h:mm a") ("skeleton/Ehms" "E h:mm:ss a")
+  ("skeleton/GyMMM" "MMM y G") ("skeleton/GyMMMd" "d MMM, y G")
+  ("skeleton/GyMMMEd" "E, d 'ta'’ MMM, y G") ("skeleton/h" "h a")
+  ("skeleton/hm" "h:mm a") ("skeleton/hms" "h:mm:ss a")
+  ("skeleton/hmsv" "h:mm:ss a v") ("skeleton/hmv" "h:mm a v")
+  ("skeleton/MEd" "E, M-d") ("skeleton/MMMEd" "E, d 'ta'’ MMM")
+  ("skeleton/MMMMd" "d 'ta'’ MMMM") ("skeleton/MMMMW" "W 'ġimgħa' 'ta''' MMMM")
+  ("skeleton/yMd" "M/d/y") ("skeleton/yMEd" "E, d/M/y")
+  ("skeleton/yMMM" "MMM y") ("skeleton/yMMMd" "d 'ta'’ MMM, y")
+  ("skeleton/yMMMEd" "E, d 'ta'’ MMM, y") ("skeleton/yMMMM" "MMMM y")
+  ("skeleton/yMMMMd" "d 'ta'’ MMMM, y")
+  ("skeleton/yMMMMEd" "E, d 'ta'’ MMMM, y") ("skeleton/yQQQ" "QQQ - y")
+  ("skeleton/yQQQQ" "QQQQ - y") ("skeleton/yw" "w 'ġimgħa' 'ta''' Y"))
+ (CALENDARS
+  (GREGORIAN
+   (MONTHS
+    (STAND-ALONE
+     (NARROW
+      (DEFAULT (12 . "Dċ") (11 . "Nv") (10 . "Ob") (9 . "St") (8 . "Aw")
+       (7 . "Lj") (6 . "Ġn") (5 . "Mj") (4 . "Ap") (3 . "Mz") (2 . "Fr")
+       (1 . "Jn"))))
+    (FORMAT
+     (WIDE
+      (DEFAULT (12 . "Diċembru") (11 . "Novembru") (10 . "Ottubru")
+       (9 . "Settembru") (8 . "Awwissu") (7 . "Lulju") (6 . "Ġunju")
+       (5 . "Mejju") (4 . "April") (3 . "Marzu") (2 . "Frar") (1 . "Jannar")))
+     (NARROW
+      (DEFAULT (12 . "D") (11 . "N") (10 . "O") (9 . "S") (8 . "A") (7 . "L")
+       (6 . "Ġ") (5 . "M") (4 . "A") (3 . "M") (2 . "F") (1 . "J")))
+     (ABBREVIATED
+      (DEFAULT (12 . "Diċ") (11 . "Nov") (10 . "Ott") (9 . "Set") (8 . "Aww")
+       (7 . "Lul") (6 . "Ġun") (5 . "Mej") (4 . "Apr") (3 . "Mar") (2 . "Fra")
+       (1 . "Jan")))))
+   (DAYS
+    (STAND-ALONE
+     (NARROW
+      (DEFAULT (SAT . "Sb") (FRI . "Ġm") (THU . "Ħm") (WED . "Er") (TUE . "Tl")
+       (MON . "Tn") (SUN . "Ħd"))))
+    (FORMAT
+     (WIDE
+      (DEFAULT (SAT . "Is-Sibt") (FRI . "Il-Ġimgħa") (THU . "Il-Ħamis")
+       (WED . "L-Erbgħa") (TUE . "It-Tlieta") (MON . "It-Tnejn")
+       (SUN . "Il-Ħadd")))
+     (NARROW
+      (DEFAULT (SAT . "Sb") (FRI . "Ġm") (THU . "Ħm") (WED . "Er") (TUE . "Tl")
+       (MON . "T") (SUN . "Ħd")))
+     (ABBREVIATED
+      (DEFAULT (SAT . "Sib") (FRI . "Ġim") (THU . "Ħam") (WED . "Erb")
+       (TUE . "Tli") (MON . "Tne") (SUN . "Ħad")))))
+   (QUARTERS
+    (FORMAT
+     (WIDE
+      (DEFAULT (4 . "4ba’ kwart") (3 . "3et kwart") (2 . "2ni kwart")
+       (1 . "1el kwart")))
+     (ABBREVIATED (DEFAULT (4 . "K4") (3 . "K3") (2 . "K2") (1 . "K1")))))
+   (DAY-PERIODS (STAND-ALONE (NARROW (DEFAULT (PM . "pm") (AM . "am"))))
+    (FORMAT (NARROW (DEFAULT (PM . "pm") (AM . "am")))))
+   (ERAS
+    (ABBREVIATED (VARIANT (1 . "EK") (0 . "QEK"))
+     (DEFAULT (1 . "WK") (0 . "QK")))
+    (WIDE (DEFAULT (1 . "Wara Kristu") (0 . "Qabel Kristu"))))
+   (DATE-FORMATS (SHORT (PATTERN . "dd/MM/y")) (MEDIUM (PATTERN . "dd MMM y"))
+    (LONG (PATTERN . "d 'ta'’ MMMM y"))
+    (FULL (PATTERN . "EEEE, d 'ta'’ MMMM y")))
+   (TIME-FORMATS (SHORT (PATTERN . "HH:mm")) (MEDIUM (PATTERN . "HH:mm:ss"))
+    (LONG (PATTERN . "HH:mm:ss z")) (FULL (PATTERN . "HH:mm:ss zzzz")))
+   (DATETIME-FORMATS (SHORT (PATTERN . "{1} {0}"))
+    (MEDIUM (PATTERN . "{1} {0}")) (LONG (PATTERN . "{1} {0}"))
+    (FULL (PATTERN . "{1} {0}"))))
+  (GENERIC
+   (DATE-FORMATS (SHORT (PATTERN . "dd/MM/y GGGGG"))
+    (MEDIUM (PATTERN . "dd MMM y G")) (LONG (PATTERN . "d 'ta'’ MMMM y G"))
+    (FULL (PATTERN . "EEEE, d 'ta'’ MMMM y G")))
+   (DATETIME-FORMATS (SHORT (PATTERN . "{1} {0}"))))))

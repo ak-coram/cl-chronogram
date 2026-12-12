@@ -1,0 +1,1 @@
+((LANGUAGE . "tyv") (:FORMATTER-DATA) (TERRITORY . "RU"))

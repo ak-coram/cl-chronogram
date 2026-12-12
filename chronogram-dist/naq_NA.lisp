@@ -1,0 +1,1 @@
+((LANGUAGE . "naq") (:FORMATTER-DATA) (TERRITORY . "NA"))

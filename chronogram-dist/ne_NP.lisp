@@ -1,0 +1,1 @@
+((LANGUAGE . "ne") (:FORMATTER-DATA) (TERRITORY . "NP"))

@@ -1,0 +1,1 @@
+((LANGUAGE . "ewo") (:FORMATTER-DATA) (TERRITORY . "CM"))

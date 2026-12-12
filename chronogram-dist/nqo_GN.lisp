@@ -1,0 +1,1 @@
+((LANGUAGE . "nqo") (:FORMATTER-DATA) (TERRITORY . "GN"))

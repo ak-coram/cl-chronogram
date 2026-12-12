@@ -1,0 +1,1 @@
+((LANGUAGE . "kl") (:FORMATTER-DATA) (TERRITORY . "GL"))

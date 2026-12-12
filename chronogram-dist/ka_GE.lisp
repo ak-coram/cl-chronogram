@@ -1,0 +1,1 @@
+((LANGUAGE . "ka") (:FORMATTER-DATA) (TERRITORY . "GE"))

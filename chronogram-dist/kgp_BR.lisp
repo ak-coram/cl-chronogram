@@ -1,0 +1,1 @@
+((LANGUAGE . "kgp") (:FORMATTER-DATA) (TERRITORY . "BR"))

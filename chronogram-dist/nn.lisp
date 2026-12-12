@@ -1,0 +1,363 @@
+((LANGUAGE . "nn")
+ (:FORMATTER-DATA
+  ("zone-names"
+   (("metazone" "Acre" "long" "standard" "normaltid for Acre")
+    ("metazone" "Acre" "long" "daylight" "sommartid for Acre")
+    ("metazone" "Acre" "long" "generic" "tidssone for Acre")
+    ("metazone" "Africa_Eastern" "long" "standard" "austafrikansk tid")
+    ("metazone" "Alaska" "long" "standard" "normaltid for Alaska")
+    ("metazone" "Alaska" "long" "daylight" "alaskisk sommartid")
+    ("metazone" "Alaska" "long" "generic" "tidssone for Alaska")
+    ("metazone" "Amazon" "long" "standard" "normaltid for Amazonas")
+    ("metazone" "Amazon" "long" "daylight" "sommartid for Amazonas")
+    ("metazone" "Amazon" "long" "generic" "tidssone for Amazonas")
+    ("metazone" "America_Central" "long" "standard"
+     "normaltid for sentrale Nord-Amerika")
+    ("metazone" "America_Central" "long" "daylight"
+     "sommartid for sentrale Nord-Amerika")
+    ("metazone" "America_Central" "long" "generic"
+     "tidssone for sentrale Nord-Amerika")
+    ("metazone" "America_Eastern" "long" "standard"
+     "normaltid for den nordamerikanske austkysten")
+    ("metazone" "America_Eastern" "long" "daylight"
+     "sommartid for den nordamerikanske austkysten")
+    ("metazone" "America_Eastern" "long" "generic"
+     "tidssone for den nordamerikanske austkysten")
+    ("metazone" "America_Mountain" "long" "standard"
+     "normaltid for Rocky Mountains (USA)")
+    ("metazone" "America_Mountain" "long" "daylight"
+     "sommartid for Rocky Mountains (USA)")
+    ("metazone" "America_Mountain" "long" "generic"
+     "tidssone for Rocky Mountains (USA)")
+    ("metazone" "America_Pacific" "long" "standard"
+     "normaltid for den nordamerikanske stillehavskysten")
+    ("metazone" "America_Pacific" "long" "daylight"
+     "sommartid for den nordamerikanske stillehavskysten")
+    ("metazone" "America_Pacific" "long" "generic"
+     "tidssone for den nordamerikanske stillehavskysten")
+    ("metazone" "Apia" "long" "standard" "normaltid for Samoa")
+    ("metazone" "Apia" "long" "daylight" "sommartid for Apia")
+    ("metazone" "Apia" "long" "generic" "tidssone for Samoa")
+    ("metazone" "Arabian" "long" "standard" "arabisk normaltid")
+    ("metazone" "Arabian" "long" "daylight" "arabisk sommartid")
+    ("metazone" "Arabian" "long" "generic" "tidssone for Saudi-Arabia")
+    ("metazone" "Argentina" "long" "standard" "argentinsk normaltid")
+    ("metazone" "Argentina" "long" "daylight" "argentinsk sommartid")
+    ("metazone" "Argentina" "long" "generic" "argentinsk tid")
+    ("metazone" "Argentina_Western" "long" "standard"
+     "vestargentinsk normaltid")
+    ("metazone" "Argentina_Western" "long" "daylight"
+     "vestargentinsk sommartid")
+    ("metazone" "Argentina_Western" "long" "generic" "vestargentinsk tid")
+    ("metazone" "Armenia" "long" "standard" "normaltid for Armenia")
+    ("metazone" "Armenia" "long" "daylight" "armensk sommartid")
+    ("metazone" "Armenia" "long" "generic" "tidssone for Armenia")
+    ("metazone" "Atlantic" "long" "standard"
+     "normaltid for den nordamerikanske atlanterhavskysten")
+    ("metazone" "Atlantic" "long" "daylight"
+     "sommartid for den nordamerikanske atlanterhavskysten")
+    ("metazone" "Atlantic" "long" "generic"
+     "tidssone for den nordamerikanske atlanterhavskysten")
+    ("metazone" "Australia_Central" "long" "standard"
+     "sentralaustralsk standardtid")
+    ("metazone" "Australia_Central" "long" "daylight"
+     "sentralaustralsk sommartid")
+    ("metazone" "Australia_Central" "long" "generic"
+     "tidssone for Sentral-Australia")
+    ("metazone" "Australia_CentralWestern" "long" "standard"
+     "vest-sentralaustralsk standardtid")
+    ("metazone" "Australia_CentralWestern" "long" "daylight"
+     "vest-sentralaustralsk sommartid")
+    ("metazone" "Australia_CentralWestern" "long" "generic"
+     "tidssone for Sentralvest-Australia")
+    ("metazone" "Australia_Eastern" "long" "standard"
+     "austaustralsk standardtid")
+    ("metazone" "Australia_Eastern" "long" "daylight"
+     "austaustralsk sommartid")
+    ("metazone" "Australia_Eastern" "long" "generic" "austaustralsk tid")
+    ("metazone" "Australia_Western" "long" "standard"
+     "vestaustralsk standardtid")
+    ("metazone" "Australia_Western" "long" "daylight"
+     "vestaustralsk sommartid")
+    ("metazone" "Australia_Western" "long" "generic"
+     "tidssone for Vest-Australia")
+    ("metazone" "Azerbaijan" "long" "standard" "normaltid for Aserbajdsjan")
+    ("metazone" "Azerbaijan" "long" "daylight" "aserbajdsjansk sommartid")
+    ("metazone" "Azerbaijan" "long" "generic" "tidssone for Aserbajdsjan")
+    ("metazone" "Azores" "long" "standard" "normaltid for Asorene")
+    ("metazone" "Azores" "long" "daylight" "asorisk sommartid")
+    ("metazone" "Azores" "long" "generic" "tidssone for Asorene")
+    ("metazone" "Bangladesh" "long" "standard" "normaltid for Bangladesh")
+    ("metazone" "Bangladesh" "long" "daylight" "bangladeshisk sommartid")
+    ("metazone" "Bangladesh" "long" "generic" "tidssone for Bangladesh")
+    ("metazone" "Brasilia" "long" "standard" "normaltid for Brasilia")
+    ("metazone" "Brasilia" "long" "daylight" "sommartid for Brasilia")
+    ("metazone" "Brasilia" "long" "generic" "tidssone for Brasilia")
+    ("metazone" "British" "long" "daylight" "britisk sommartid")
+    ("metazone" "British" "long" "generic" "tidssone for Storbritannia")
+    ("metazone" "Cape_Verde" "long" "standard" "normaltid for Kapp Verde")
+    ("metazone" "Cape_Verde" "long" "daylight" "kappverdisk sommartid")
+    ("metazone" "Cape_Verde" "long" "generic" "tidssone for Kapp Verde")
+    ("metazone" "Chatham" "long" "standard" "normaltid for Chatham")
+    ("metazone" "Chatham" "long" "daylight" "sommartid for Chatham")
+    ("metazone" "Chatham" "long" "generic" "tidssone for Chatham")
+    ("metazone" "Chile" "long" "standard" "chilensk normaltid")
+    ("metazone" "Chile" "long" "daylight" "chilensk sommartid")
+    ("metazone" "Chile" "long" "generic" "chilensk tid")
+    ("metazone" "China" "long" "standard" "normaltid for Kina")
+    ("metazone" "China" "long" "daylight" "kinesisk sommartid")
+    ("metazone" "China" "long" "generic" "tidssone for Kina")
+    ("metazone" "Cocos" "long" "standard" "tidssone for Kokosøyane")
+    ("metazone" "Colombia" "long" "standard" "kolombiansk normaltid")
+    ("metazone" "Colombia" "long" "daylight" "kolombiansk sommartid")
+    ("metazone" "Colombia" "long" "generic" "kolombiansk tid")
+    ("metazone" "Cook" "long" "standard" "normaltid for Cookøyane")
+    ("metazone" "Cook" "long" "daylight" "sommartid for Cookøyane")
+    ("metazone" "Cook" "long" "generic" "tidssone for Cookøyane")
+    ("metazone" "Cuba" "long" "standard" "normaltid for Cuba")
+    ("metazone" "Cuba" "long" "daylight" "sommartid for Cuba")
+    ("metazone" "Cuba" "long" "generic" "tidssone for Cuba")
+    ("metazone" "DumontDUrville" "long" "standard"
+     "tidssone for Dumont-d’Urville")
+    ("metazone" "East_Timor" "long" "standard" "austtimoresisk tid")
+    ("metazone" "Easter" "long" "standard" "normaltid for Påskeøya")
+    ("metazone" "Easter" "long" "daylight" "sommartid for Påskeøya")
+    ("metazone" "Easter" "long" "generic" "tidssone for Påskeøya")
+    ("metazone" "Europe_Central" "long" "standard"
+     "sentraleuropeisk standardtid")
+    ("metazone" "Europe_Central" "long" "daylight"
+     "sentraleuropeisk sommartid")
+    ("metazone" "Europe_Central" "long" "generic"
+     "tidssone for Sentral-Europa")
+    ("metazone" "Europe_Eastern" "long" "standard" "austeuropeisk standardtid")
+    ("metazone" "Europe_Eastern" "long" "daylight" "austeuropeisk sommartid")
+    ("metazone" "Europe_Eastern" "long" "generic" "austeuropeisk tid")
+    ("metazone" "Europe_Further_Eastern" "long" "standard"
+     "fjern-austeuropeisk tid")
+    ("metazone" "Europe_Western" "long" "standard" "vesteuropeisk standardtid")
+    ("metazone" "Europe_Western" "long" "daylight" "vesteuropeisk sommartid")
+    ("metazone" "Europe_Western" "long" "generic" "tidssone for Vest-Europa")
+    ("metazone" "Falkland" "long" "standard" "normaltid for Falklandsøyane")
+    ("metazone" "Falkland" "long" "daylight" "sommartid for Falklandsøyane")
+    ("metazone" "Falkland" "long" "generic" "tidssone for Falklandsøyane")
+    ("metazone" "Fiji" "long" "standard" "normaltid for Fiji")
+    ("metazone" "Fiji" "long" "daylight" "sommartid for Fiji")
+    ("metazone" "Fiji" "long" "generic" "tidssone for Fiji")
+    ("metazone" "French_Southern" "long" "standard"
+     "tidssone for Dei franske sørterritoria")
+    ("metazone" "Galapagos" "long" "standard" "tidssone for Galápagosøyane")
+    ("metazone" "Georgia" "long" "standard" "normaltid for Georgia")
+    ("metazone" "Georgia" "long" "daylight" "georgisk sommartid")
+    ("metazone" "Georgia" "long" "generic" "tidssone for Georgia")
+    ("metazone" "Gilbert_Islands" "long" "standard"
+     "tidssone for Gilbertøyane")
+    ("metazone" "Greenland" "long" "standard" "normaltid for Grønland")
+    ("metazone" "Greenland" "long" "daylight" "sommartid for Grønland")
+    ("metazone" "Greenland" "long" "generic" "tidssone for Grønland")
+    ("metazone" "Greenland_Eastern" "long" "standard"
+     "normaltid for Austgrønland")
+    ("metazone" "Greenland_Eastern" "long" "daylight"
+     "sommartid for Austgrønland")
+    ("metazone" "Greenland_Eastern" "long" "generic"
+     "tidssone for Austgrønland")
+    ("metazone" "Greenland_Western" "long" "standard"
+     "normaltid for Vestgrønland")
+    ("metazone" "Greenland_Western" "long" "daylight"
+     "sommartid for Vestgrønland")
+    ("metazone" "Greenland_Western" "long" "generic"
+     "tidssone for Vestgrønland")
+    ("metazone" "Hawaii" "long" "standard" "normaltid for Hawaii/Aleutane")
+    ("metazone" "Hawaii_Aleutian" "long" "standard"
+     "normaltid for Hawaii og Aleutane")
+    ("metazone" "Hawaii_Aleutian" "long" "daylight"
+     "sommartid for Hawaii og Aleutane")
+    ("metazone" "Hawaii_Aleutian" "long" "generic"
+     "tidssone for Hawaii og Aleutane")
+    ("metazone" "Hong_Kong" "long" "standard" "hongkongkinesisk normaltid")
+    ("metazone" "Hong_Kong" "long" "daylight" "hongkongkinesisk sommartid")
+    ("metazone" "Hong_Kong" "long" "generic" "hongkongkinesisk tid")
+    ("metazone" "Hovd" "long" "standard" "normaltid for Khovd")
+    ("metazone" "Hovd" "long" "daylight" "sommartid for Khovd")
+    ("metazone" "Hovd" "long" "generic" "tidssone for Khovd")
+    ("metazone" "Indonesia_Eastern" "long" "standard" "austindonesisk tid")
+    ("metazone" "Iran" "long" "standard" "normaltid for Iran")
+    ("metazone" "Iran" "long" "daylight" "iransk sommartid")
+    ("metazone" "Iran" "long" "generic" "tidssone for Iran")
+    ("metazone" "Irkutsk" "long" "standard" "normaltid for Irkutsk")
+    ("metazone" "Irkutsk" "long" "daylight" "sommartid for Irkutsk")
+    ("metazone" "Irkutsk" "long" "generic" "tidssone for Irkutsk")
+    ("metazone" "Israel" "long" "standard" "normaltid for Israel")
+    ("metazone" "Israel" "long" "daylight" "israelsk sommartid")
+    ("metazone" "Israel" "long" "generic" "tidssone for Israel")
+    ("metazone" "Japan" "long" "standard" "normaltid for Japan")
+    ("metazone" "Japan" "long" "daylight" "japansk sommartid")
+    ("metazone" "Japan" "long" "generic" "tidssone for Japan")
+    ("metazone" "Kamchatka" "long" "standard" "normaltid for Kamsjatka")
+    ("metazone" "Kamchatka" "long" "daylight" "sommartid for Kamsjatka")
+    ("metazone" "Kamchatka" "long" "generic" "tidssone for Kamsjatka")
+    ("metazone" "Kazakhstan_Eastern" "long" "standard" "austkasakhstansk tid")
+    ("metazone" "Korea" "long" "standard" "normaltid for Korea")
+    ("metazone" "Korea" "long" "daylight" "koreansk sommartid")
+    ("metazone" "Korea" "long" "generic" "tidssone for Korea")
+    ("metazone" "Krasnoyarsk" "long" "standard" "normaltid for Krasnojarsk")
+    ("metazone" "Krasnoyarsk" "long" "daylight" "sommartid for Krasnojarsk")
+    ("metazone" "Krasnoyarsk" "long" "generic" "tidssone for Krasnojarsk")
+    ("metazone" "Line_Islands" "long" "standard" "tidssone for Lineøyane")
+    ("metazone" "Lord_Howe" "long" "standard" "normaltid for Lord Howe-øya")
+    ("metazone" "Lord_Howe" "long" "daylight" "sommartid for Lord Howe-øya")
+    ("metazone" "Lord_Howe" "long" "generic" "tidssone for Lord Howe-øya")
+    ("metazone" "Magadan" "long" "standard" "normaltid for Magadan")
+    ("metazone" "Magadan" "long" "daylight" "sommartid for Magadan")
+    ("metazone" "Magadan" "long" "generic" "tidssone for Magadan")
+    ("metazone" "Marquesas" "long" "standard" "tidssone for Marquesasøyane")
+    ("metazone" "Mauritius" "long" "standard" "normaltid for Mauritius")
+    ("metazone" "Mauritius" "long" "daylight" "mauritisk sommartid")
+    ("metazone" "Mauritius" "long" "generic" "tidssone for Mauritius")
+    ("metazone" "Mexico_Pacific" "long" "standard"
+     "normaltid for den meksikanske stillehavskysten")
+    ("metazone" "Mexico_Pacific" "long" "daylight"
+     "sommartid for den meksikanske stillehavskysten")
+    ("metazone" "Mexico_Pacific" "long" "generic"
+     "tidssone for den meksikanske stillehavskysten")
+    ("metazone" "Mongolia" "long" "standard" "normaltid for Ulan Bator")
+    ("metazone" "Mongolia" "long" "daylight" "sommartid for Ulan Bator")
+    ("metazone" "Mongolia" "long" "generic" "tidssone for Ulan Bator")
+    ("metazone" "Moscow" "long" "standard" "normaltid for Moskva")
+    ("metazone" "Moscow" "long" "daylight" "sommartid for Moskva")
+    ("metazone" "Moscow" "long" "generic" "tidssone for Moskva")
+    ("metazone" "New_Caledonia" "long" "standard" "normaltid for Ny-Caledonia")
+    ("metazone" "New_Caledonia" "long" "daylight" "kaledonsk sommartid")
+    ("metazone" "New_Caledonia" "long" "generic" "tidssone for Ny-Caledonia")
+    ("metazone" "New_Zealand" "long" "standard" "nyzealandsk normaltid")
+    ("metazone" "New_Zealand" "long" "daylight" "nyzealandsk sommartid")
+    ("metazone" "New_Zealand" "long" "generic" "nyzealandsk tid")
+    ("metazone" "Newfoundland" "long" "standard" "normaltid for Newfoundland")
+    ("metazone" "Newfoundland" "long" "daylight" "sommartid for Newfoundland")
+    ("metazone" "Newfoundland" "long" "generic" "tidssone for Newfoundland")
+    ("metazone" "Norfolk" "long" "standard" "normaltid for Norfolkøya")
+    ("metazone" "Norfolk" "long" "daylight" "sommartid for Norfolkøya")
+    ("metazone" "Norfolk" "long" "generic" "tidssone for Norfolkøya")
+    ("metazone" "Noronha" "long" "standard"
+     "normaltid for Fernando de Noronha")
+    ("metazone" "Noronha" "long" "daylight"
+     "sommartid for Fernando de Noronha")
+    ("metazone" "Noronha" "long" "generic" "tidssone for Fernando de Noronha")
+    ("metazone" "Novosibirsk" "long" "standard" "normaltid for Novosibirsk")
+    ("metazone" "Novosibirsk" "long" "daylight" "sommartid for Novosibirsk")
+    ("metazone" "Novosibirsk" "long" "generic" "tidssone for Novosibirsk")
+    ("metazone" "Omsk" "long" "standard" "normaltid for Omsk")
+    ("metazone" "Omsk" "long" "daylight" "sommartid for Omsk")
+    ("metazone" "Omsk" "long" "generic" "tidssone for Omsk")
+    ("metazone" "Pakistan" "long" "standard" "normaltid for Pakistan")
+    ("metazone" "Pakistan" "long" "daylight" "pakistansk sommartid")
+    ("metazone" "Pakistan" "long" "generic" "tidssone for Pakistan")
+    ("metazone" "Paraguay" "long" "standard" "paraguayansk normaltid")
+    ("metazone" "Paraguay" "long" "daylight" "paraguayansk sommartid")
+    ("metazone" "Paraguay" "long" "generic" "paraguayansk tid")
+    ("metazone" "Peru" "long" "standard" "peruansk normaltid")
+    ("metazone" "Peru" "long" "daylight" "peruansk sommartid")
+    ("metazone" "Peru" "long" "generic" "peruansk tid")
+    ("metazone" "Philippines" "long" "standard" "normaltid for Filippinene")
+    ("metazone" "Philippines" "long" "daylight" "filippinsk sommartid")
+    ("metazone" "Philippines" "long" "generic" "tidssone for Filippinene")
+    ("metazone" "Phoenix_Islands" "long" "standard"
+     "tidssone for Phoenixøyane")
+    ("metazone" "Pierre_Miquelon" "long" "standard"
+     "normaltid for Saint-Pierre-et-Miquelon")
+    ("metazone" "Pierre_Miquelon" "long" "daylight"
+     "sommartid for Saint-Pierre-et-Miquelon")
+    ("metazone" "Pierre_Miquelon" "long" "generic"
+     "tidssone for Saint-Pierre-et-Miquelon")
+    ("metazone" "Sakhalin" "long" "standard" "normaltid for Sakhalin")
+    ("metazone" "Sakhalin" "long" "daylight" "sommartid for Sakhalin")
+    ("metazone" "Sakhalin" "long" "generic" "tidssone for Sakhalin")
+    ("metazone" "Samara" "long" "standard" "normaltid for Samara")
+    ("metazone" "Samara" "long" "daylight" "sommartid for Samara")
+    ("metazone" "Samara" "long" "generic" "tidssone for Samara")
+    ("metazone" "Taipei" "long" "standard" "normaltid for Taipei")
+    ("metazone" "Taipei" "long" "daylight" "sommartid for Taipei")
+    ("metazone" "Taipei" "long" "generic" "tidssone for Taipei")
+    ("metazone" "Tonga" "long" "standard" "normaltid for Tonga")
+    ("metazone" "Tonga" "long" "daylight" "tongansk sommartid")
+    ("metazone" "Tonga" "long" "generic" "tidssone for Tonga")
+    ("metazone" "Truk" "long" "standard" "tidssone for Chuukøyane")
+    ("metazone" "Turkey" "long" "standard" "normaltid for Tyrkia")
+    ("metazone" "Turkey" "long" "daylight" "tyrkisk sommartid")
+    ("metazone" "Turkey" "long" "generic" "tidssone for Tyrkia")
+    ("metazone" "Turkmenistan" "long" "standard" "normaltid for Turkmenistan")
+    ("metazone" "Turkmenistan" "long" "daylight" "turkmensk sommartid")
+    ("metazone" "Turkmenistan" "long" "generic" "tidssone for Turkmenistan")
+    ("metazone" "Uruguay" "long" "standard" "uruguayansk normaltid")
+    ("metazone" "Uruguay" "long" "daylight" "uruguayansk sommartid")
+    ("metazone" "Uruguay" "long" "generic" "uruguayansk tid")
+    ("metazone" "Uzbekistan" "long" "standard" "normaltid for Usbekistan")
+    ("metazone" "Uzbekistan" "long" "daylight" "usbekisk sommartid")
+    ("metazone" "Uzbekistan" "long" "generic" "tidssone for Usbekistan")
+    ("metazone" "Vanuatu" "long" "standard" "normaltid for Vanuatu")
+    ("metazone" "Vanuatu" "long" "daylight" "vanuatisk sommartid")
+    ("metazone" "Vanuatu" "long" "generic" "tidssone for Vanuatu")
+    ("metazone" "Vladivostok" "long" "standard" "normaltid for Vladivostok")
+    ("metazone" "Vladivostok" "long" "daylight" "sommartid for Vladivostok")
+    ("metazone" "Vladivostok" "long" "generic" "tidssone for Vladivostok")
+    ("metazone" "Volgograd" "long" "standard" "normaltid for Volgograd")
+    ("metazone" "Volgograd" "long" "daylight" "sommartid for Volgograd")
+    ("metazone" "Volgograd" "long" "generic" "tidssone for Volgograd")
+    ("metazone" "Wallis" "long" "standard"
+     "tidssone for Wallis- og Futunaøyane")
+    ("metazone" "Yakutsk" "long" "standard" "normaltid for Jakutsk")
+    ("metazone" "Yakutsk" "long" "daylight" "sommartid for Jakutsk")
+    ("metazone" "Yakutsk" "long" "generic" "tidssone for Jakutsk")
+    ("metazone" "Yekaterinburg" "long" "standard"
+     "normaltid for Jekaterinburg")
+    ("metazone" "Yekaterinburg" "long" "daylight"
+     "sommartid for Jekaterinburg")
+    ("metazone" "Yekaterinburg" "long" "generic"
+     "tidssone for Jekaterinburg")))
+  ("field-name/month" "månad") ("field-name/week" "veke")
+  ("field-name/week-narrow" "v.") ("field-name/weekOfMonth" "veke i månaden")
+  ("field-name/weekOfMonth-short" "veke i md.")
+  ("field-name/weekOfMonth-narrow" "veke i md.")
+  ("field-name/weekday" "vekedag") ("field-name/weekday-narrow" "veked.")
+  ("field-name/weekdayOfMonth" "vekedag i månaden")
+  ("field-name/weekdayOfMonth-short" "veked. i md.")
+  ("field-name/weekdayOfMonth-narrow" "veked. i md.")
+  ("field-name/minute-narrow" "min") ("skeleton/EHm" "E HH:mm")
+  ("skeleton/EHms" "E HH:mm:ss") ("skeleton/MMMMW" "'veke' W 'i' MMMM")
+  ("skeleton/yw" "'veke' w 'i' Y"))
+ (CALENDARS (ISO8601)
+  (GREGORIAN
+   (DAYS
+    (FORMAT
+     (WIDE
+      (DEFAULT (SAT . "laurdag") (FRI . "fredag") (THU . "torsdag")
+       (WED . "onsdag") (TUE . "tysdag") (MON . "måndag") (SUN . "søndag")))
+     (SHORT
+      (DEFAULT (SAT . "la.") (FRI . "fr.") (THU . "to.") (WED . "on.")
+       (TUE . "ty.") (MON . "må.") (SUN . "sø.")))
+     (ABBREVIATED
+      (DEFAULT (SAT . "la.") (FRI . "fr.") (THU . "to.") (WED . "on.")
+       (TUE . "ty.") (MON . "må.") (SUN . "sø.")))))
+   (QUARTERS
+    (STAND-ALONE (NARROW (DEFAULT (4 . "4") (3 . "3") (2 . "2") (1 . "1")))))
+   (DAY-PERIODS
+    (STAND-ALONE
+     (WIDE
+      (DEFAULT (NIGHT1 . "natt") (EVENING1 . "kveld")
+       (AFTERNOON1 . "ettermiddag") (MORNING2 . "formiddag")
+       (MORNING1 . "morgon"))))
+    (FORMAT
+     (WIDE
+      (DEFAULT (NIGHT1 . "på natta") (EVENING1 . "på kvelden")
+       (AFTERNOON1 . "på ettermiddagen") (MORNING2 . "på formiddagen")
+       (MORNING1 . "på morgonen") (MIDNIGHT . "midnatt")))
+     (ABBREVIATED (DEFAULT (PM . "e.m.") (AM . "f.m.")))))
+   (ERAS (NARROW (VARIANT (1 . "vt") (0 . "fvt")))
+    (WIDE (VARIANT (1 . "etter vår tidsrekning") (0 . "før vår tidsrekning"))))
+   (DATE-FORMATS (SHORT (PATTERN . "dd.MM.y")) (MEDIUM (PATTERN . "d. MMM y"))
+    (LONG (PATTERN . "d. MMMM y")) (FULL (PATTERN . "EEEE d. MMMM y")))
+   (TIME-FORMATS (SHORT (PATTERN . "HH:mm")) (MEDIUM (PATTERN . "HH:mm:ss"))
+    (LONG (PATTERN . "HH:mm:ss z")) (FULL (PATTERN . "HH:mm:ss zzzz")))
+   (DATETIME-FORMATS (SHORT (PATTERN . "{1}, {0}"))
+    (MEDIUM (PATTERN . "{1}, {0}")) (LONG (PATTERN . "{1} 'kl'. {0}"))
+    (FULL (PATTERN . "{1} {0}"))))
+  (GENERIC)))

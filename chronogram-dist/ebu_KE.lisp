@@ -1,0 +1,1 @@
+((LANGUAGE . "ebu") (:FORMATTER-DATA) (TERRITORY . "KE"))

@@ -1,0 +1,6 @@
+((LANGUAGE . "ms") (:FORMATTER-DATA ("number-symbol/latn/decimal" ","))
+ (TERRITORY . "BN")
+ (CALENDARS (ISLAMIC (DATE-FORMATS (FULL (PATTERN . "dd MMMM y G"))))
+  (GREGORIAN (DATE-FORMATS (FULL (PATTERN . "dd MMMM y"))))
+  (GENERIC (DATE-FORMATS (FULL (PATTERN . "dd MMMM y G"))))
+  (BUDDHIST (DATE-FORMATS (FULL (PATTERN . "dd MMMM y G"))))))

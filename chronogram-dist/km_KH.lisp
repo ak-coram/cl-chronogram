@@ -1,0 +1,1 @@
+((LANGUAGE . "km") (:FORMATTER-DATA) (TERRITORY . "KH"))

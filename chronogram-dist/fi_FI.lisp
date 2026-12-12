@@ -1,0 +1,1 @@
+((LANGUAGE . "fi") (:FORMATTER-DATA) (TERRITORY . "FI"))

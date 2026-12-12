@@ -1,0 +1,20 @@
+((LANGUAGE . "it")
+ (:FORMATTER-DATA ("number-symbol/latn/decimal" ".")
+  ("calendar-skeleton/generic/hhmm" "hh:mm a")
+  ("calendar-skeleton/generic/HHmm" "HH:mm")
+  ("calendar-skeleton/generic/hhmmss" "hh:mm:ss a")
+  ("calendar-skeleton/generic/HHmmss" "HH:mm:ss")
+  ("calendar-skeleton/generic/MMdd" "dd.MM")
+  ("calendar-skeleton/generic/yMM" "MM.y GGGGG") ("skeleton/hhmm" "hh:mm a")
+  ("skeleton/HHmm" "HH:mm") ("skeleton/hhmmss" "hh:mm:ss a")
+  ("skeleton/HHmmss" "HH:mm:ss") ("skeleton/MMdd" "dd.MM")
+  ("skeleton/yMM" "MM.y"))
+ (TERRITORY . "CH")
+ (CALENDARS
+  (GREGORIAN
+   (DATE-FORMATS (SHORT (PATTERN . "dd.MM.yy"))
+    (FULL (PATTERN . "EEEE, d MMMM y"))))
+  (GENERIC
+   (DATE-FORMATS (SHORT (PATTERN . "dd.MM.yy GGGGG"))
+    (MEDIUM (PATTERN . "d MMM y G")) (LONG (PATTERN . "d MMMM y G"))
+    (FULL (PATTERN . "EEEE, d MMMM y G"))))))

@@ -1,0 +1,491 @@
+((LANGUAGE . "xnr")
+ (:FORMATTER-DATA ("calendar-name/buddhist" "बौद्ध पंचांग")
+  ("calendar-name/chinese" "चीनी पंचांग")
+  ("calendar-name/dangi" "दांगी कैलेंडर")
+  ("calendar-name/ethiopic" "इथियोपिक कैलेंडर")
+  ("calendar-name/gregorian" "ग्रेगोरियन कैलेंडर")
+  ("calendar-name/hebrew" "हिब्रू पंचांग")
+  ("calendar-name/indian" "भारतीय रास्टरिया कैलेंडर")
+  ("calendar-name/islamic" "इस्लामी पंचांग")
+  ("calendar-name/islamic-civil" "इस्लामी नागरिक पंचांग")
+  ("calendar-name/iso8601" "आईएसओ-8601 कैलेंडर")
+  ("calendar-name/japanese" "जापानी पंचांग")
+  ("calendar-name/persian" "फ़ारसी कैलेंडर")
+  ("calendar-name/roc" "चीनी गणतंत्र पंचांग")
+  ("zone-names"
+   (("zone" "Etc/UTC" "long" "standard" "समन्वित दुनिया दा टैम")
+    ("metazone" "Afghanistan" "long" "standard" "अफ़गानिस्ताने दा टैम")
+    ("metazone" "Africa_Central" "long" "standard" "मध्य अफ़्रीका दा टैम")
+    ("metazone" "Africa_Eastern" "long" "standard" "पैलेी अफ़्रीका दा टैम")
+    ("metazone" "Africa_Southern" "long" "standard" "दखण अफ़्रीका दा मानक टैम")
+    ("metazone" "Africa_Western" "long" "standard" "पश्चिम अफ़्रीका दा टैम")
+    ("metazone" "Alaska" "long" "standard" "अलास्‍का दा मानक टैम")
+    ("metazone" "Alaska" "long" "daylight"
+     "अलास्‍का दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "Alaska" "long" "generic" "अलास्का दा टैम")
+    ("metazone" "Amazon" "long" "standard" "एमेज़ोन दा मानक टैम")
+    ("metazone" "Amazon" "long" "daylight" "एमेज़ोन दी तोंदिया दा टैम")
+    ("metazone" "Amazon" "long" "generic" "एमेज़ोन दा टैम")
+    ("metazone" "America_Central" "long" "standard"
+     "उत्तरी अमरिकी केंद्रीय दा मानक टैम")
+    ("metazone" "America_Central" "long" "daylight"
+     "उत्तरी अमरिकी केंद्रीय दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "America_Central" "long" "generic"
+     "उत्तरी अमरिकी केंद्रीय दा टैम")
+    ("metazone" "America_Eastern" "long" "standard"
+     "उत्तरी अमरिकी पैलेी दा मानक टैम")
+    ("metazone" "America_Eastern" "long" "daylight"
+     "उत्तरी अमरिकी पैलेी दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "America_Eastern" "long" "generic" "उत्तरी अमरिकी पैलेी टैम")
+    ("metazone" "America_Mountain" "long" "standard"
+     "उत्तरी अमेरिकी पहाड़े दा मानक टैम")
+    ("metazone" "America_Mountain" "long" "daylight"
+     "उत्तरी अमेरिकी पहाड़े दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "America_Mountain" "long" "generic"
+     "उत्तरी अमरिकी पहाड़े दा टैम")
+    ("metazone" "America_Pacific" "long" "standard"
+     "उत्तरी अमेरिकी प्रशांते दा मानक टैम")
+    ("metazone" "America_Pacific" "long" "daylight"
+     "उत्तरी अमेरिकी प्रशांते दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "America_Pacific" "long" "generic"
+     "उत्तरी अमेरिकी प्रशांते दा टैम")
+    ("metazone" "Apia" "long" "standard" "एपिआ दा मानक टैम")
+    ("metazone" "Apia" "long" "daylight" "एपिआ दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "Apia" "long" "generic" "एपिआ दा टैम")
+    ("metazone" "Arabian" "long" "standard" "अरब दा मानक टैम")
+    ("metazone" "Arabian" "long" "daylight" "अरब दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "Arabian" "long" "generic" "अरब दा टैम")
+    ("metazone" "Argentina" "long" "standard" "अर्जेंटीना दा मानक टैम")
+    ("metazone" "Argentina" "long" "daylight" "अर्जेंटीना दी तोंदिया दा टैम")
+    ("metazone" "Argentina" "long" "generic" "अर्जेंटीना दा टैम")
+    ("metazone" "Argentina_Western" "long" "standard"
+     "पश्चिमी अर्जेंटीना दा मानक टैम")
+    ("metazone" "Argentina_Western" "long" "daylight"
+     "पश्चिमी अर्जेंटीना दी तोंदिया दा टैम")
+    ("metazone" "Argentina_Western" "long" "generic"
+     "पश्चिमी अर्जेंटीना दा टैम")
+    ("metazone" "Armenia" "long" "standard" "आर्मेनिया दा मानक टैम")
+    ("metazone" "Armenia" "long" "daylight" "आर्मेनिया दी तोंदिया दा टैम")
+    ("metazone" "Armenia" "long" "generic" "आर्मेनिया दा टैम")
+    ("metazone" "Atlantic" "long" "standard" "अटलांटिक दा मानक टैम")
+    ("metazone" "Atlantic" "long" "daylight"
+     "अटलांटिक दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "Atlantic" "long" "generic" "अटलांटिक दा टैम")
+    ("metazone" "Australia_Central" "long" "standard"
+     "अस्‍ट्रेलिया दे केंद्रीय दा मानक टैम")
+    ("metazone" "Australia_Central" "long" "daylight"
+     "अस्‍ट्रेलिया दे केंद्रीय दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "Australia_Central" "long" "generic"
+     "बिचले अस्ट्रेलिया दा टैम")
+    ("metazone" "Australia_CentralWestern" "long" "standard"
+     "अस्‍ट्रेलिया केंद्रीय पश्चिमी दा मानक टैम")
+    ("metazone" "Australia_CentralWestern" "long" "daylight"
+     "अस्‍ट्रेलियाई केंद्रीय पश्चिमी ध्याड़े दे उजाले दा टैम")
+    ("metazone" "Australia_CentralWestern" "long" "generic"
+     "अस्‍ट्रेलियाई केंद्रीय पश्चिमी दा टैम")
+    ("metazone" "Australia_Eastern" "long" "standard"
+     "अस्‍ट्रेलियाई पैलेी दा मानक टैम")
+    ("metazone" "Australia_Eastern" "long" "daylight"
+     "अस्‍ट्रेलियाई पैलेी दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "Australia_Eastern" "long" "generic"
+     "पैलेी अस्ट्रेलिया दा टैम")
+    ("metazone" "Australia_Western" "long" "standard"
+     "अस्ट्रेलिया पश्चिमी दा मानक टैम")
+    ("metazone" "Australia_Western" "long" "daylight"
+     "अस्ट्रेलिया पश्चिमी दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "Australia_Western" "long" "generic"
+     "पश्चिमी अस्ट्रेलिया दा टैम")
+    ("metazone" "Azerbaijan" "long" "standard" "अज़रबैजान दा मानक टैम")
+    ("metazone" "Azerbaijan" "long" "daylight" "अज़रबैजान दी तोंदिया दा टैम")
+    ("metazone" "Azerbaijan" "long" "generic" "अज़रबैजान दा टैम")
+    ("metazone" "Azores" "long" "standard" "अज़ोरेस दा मानक टैम")
+    ("metazone" "Azores" "long" "daylight" "अज़ोरेस दी तोंदिया दा टैम")
+    ("metazone" "Azores" "long" "generic" "अज़ोरेस दा टैम")
+    ("metazone" "Bangladesh" "long" "standard" "बांग्लादेशे दा मानक टैम")
+    ("metazone" "Bangladesh" "long" "daylight" "बांग्लादेशे दी तोंदिया दा टैम")
+    ("metazone" "Bangladesh" "long" "generic" "बांग्लादेशा दा टैम")
+    ("metazone" "Bhutan" "long" "standard" "भूटाने दा टैम")
+    ("metazone" "Bolivia" "long" "standard" "बोलीविया दा टैम")
+    ("metazone" "Brasilia" "long" "standard" "ब्राज़ीलिया दा मानक टैम")
+    ("metazone" "Brasilia" "long" "daylight" "ब्राज़ीलिया दी तोंदिया दा टैम")
+    ("metazone" "Brasilia" "long" "generic" "ब्राज़ीलिया दा टैम")
+    ("metazone" "British" "long" "daylight" "ब्रिटिश दी तोंदिया दा टैम")
+    ("metazone" "Brunei" "long" "standard" "ब्रूनेई दारूस्सलम दा टैम")
+    ("metazone" "Cape_Verde" "long" "standard" "केप वर्ड दा मानक टैम")
+    ("metazone" "Cape_Verde" "long" "daylight" "केप वर्ड दी तोंदिया दा टैम")
+    ("metazone" "Cape_Verde" "long" "generic" "केप वर्ड दा टैम")
+    ("metazone" "Chamorro" "long" "standard" "चामोरो दा मानक टैम")
+    ("metazone" "Chatham" "long" "standard" "चैथम दा मानक टैम")
+    ("metazone" "Chatham" "long" "daylight" "चैथम दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "Chatham" "long" "generic" "चैथम दा टैम")
+    ("metazone" "Chile" "long" "standard" "चिली दा मानक टैम")
+    ("metazone" "Chile" "long" "daylight" "चिली दी तोंदिया दा टैम")
+    ("metazone" "Chile" "long" "generic" "चिली दा टैम")
+    ("metazone" "China" "long" "standard" "चीन दा मानक टैम")
+    ("metazone" "China" "long" "daylight" "चीन दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "China" "long" "generic" "चीन दा टैम")
+    ("metazone" "Christmas" "long" "standard" "क्रिसमस टापू दा टैम")
+    ("metazone" "Cocos" "long" "standard" "कोकोस टापुआं दे झुंडे दा टैम")
+    ("metazone" "Colombia" "long" "standard" "कोलंबिया दा मानक टैम")
+    ("metazone" "Colombia" "long" "daylight" "कोलंबिया दी तोंदिया दा टैम")
+    ("metazone" "Colombia" "long" "generic" "कोलंबिया दा टैम")
+    ("metazone" "Cook" "long" "standard" "कुक टापुआं दे झुंडे दा मानक टैम")
+    ("metazone" "Cook" "long" "daylight"
+     "कुक टापुआं दे झुंडे दा अद्धी तोंदिया दा टैम")
+    ("metazone" "Cook" "long" "generic" "कुक टापुआं दे झुंडे दा टैम")
+    ("metazone" "Cuba" "long" "standard" "क्यूबा दा मानक टैम")
+    ("metazone" "Cuba" "long" "daylight" "क्यूबा दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "Cuba" "long" "generic" "क्यूबा दा टैम")
+    ("metazone" "Davis" "long" "standard" "डेविस दा टैम")
+    ("metazone" "DumontDUrville" "long" "standard"
+     "ड्यूमोंट डी अर्विले दा टैम")
+    ("metazone" "East_Timor" "long" "standard" "पैलेी तिमोरे दा टैम")
+    ("metazone" "Easter" "long" "standard" "ईस्टर टापू दा मानक टैम")
+    ("metazone" "Easter" "long" "daylight" "ईस्टर टापू दी तोंदिया दा टैम")
+    ("metazone" "Easter" "long" "generic" "ईस्टर टापू दा टैम")
+    ("metazone" "Ecuador" "long" "standard" "इक्वाडोर दा टैम")
+    ("metazone" "Europe_Central" "long" "standard" "बिचले यूरोपे दा मानक टैम")
+    ("metazone" "Europe_Central" "long" "daylight"
+     "बिचले यूरोपे दी तोंदिया दा टैम")
+    ("metazone" "Europe_Central" "long" "generic" "बिचले यूरोपे दा टैम")
+    ("metazone" "Europe_Eastern" "long" "standard" "पैलेी यूरोपे दा मानक टैम")
+    ("metazone" "Europe_Eastern" "long" "daylight"
+     "पैलेी यूरोपे दी तोंदिया दा टैम")
+    ("metazone" "Europe_Eastern" "long" "generic" "पैलेी यूरोपे दा टैम")
+    ("metazone" "Europe_Further_Eastern" "long" "standard"
+     "अग्र पैलेी यूरोपे दा टैम")
+    ("metazone" "Europe_Western" "long" "standard"
+     "पश्चिमी यूरोपे दा मानक टैम")
+    ("metazone" "Europe_Western" "long" "daylight"
+     "पश्चिमी यूरोपे दी तोंदिया दा टैम")
+    ("metazone" "Europe_Western" "long" "generic" "पश्चिमी यूरोपे दा टैम")
+    ("metazone" "Falkland" "long" "standard"
+     "फ़ॉकलैंड टापुआं दे झुंडे दा मानक टैम")
+    ("metazone" "Falkland" "long" "daylight"
+     "फ़ॉकलैंड टापुआं दे झुंडे दी तोंदिया दा टैम")
+    ("metazone" "Falkland" "long" "generic" "फ़ॉकलैंड टापुआं दे झुंडे दा टैम")
+    ("metazone" "Fiji" "long" "standard" "फ़िजी दा मानक टैम")
+    ("metazone" "Fiji" "long" "daylight" "फ़िजी दी तोंदिया दा टैम")
+    ("metazone" "Fiji" "long" "generic" "फ़िजी दा टैम")
+    ("metazone" "French_Guiana" "long" "standard" "फ़्रेंच गुयाना दा टैम")
+    ("metazone" "French_Southern" "long" "standard"
+     "दखणे बखें फ़्रांस कने अंटार्कटिक दा टैम")
+    ("metazone" "Galapagos" "long" "standard" "गैलापेगोस दा टैम")
+    ("metazone" "Gambier" "long" "standard" "गैंबियर दा टैम")
+    ("metazone" "Georgia" "long" "standard" "जॉर्जिया दा मानक टैम")
+    ("metazone" "Georgia" "long" "daylight" "जॉर्जिया दी तोंदिया दा टैम")
+    ("metazone" "Georgia" "long" "generic" "जॉर्जिया दा टैम")
+    ("metazone" "Gilbert_Islands" "long" "standard"
+     "गिल्बर्ट टापुआं दे झुंडे दा टैम")
+    ("metazone" "GMT" "long" "standard" "ग्रीनविच मीन टैम")
+    ("metazone" "Greenland_Eastern" "long" "standard"
+     "पैलेी ग्रीनलैंड दा मानक टैम")
+    ("metazone" "Greenland_Eastern" "long" "daylight"
+     "पैलेी ग्रीनलैंड दी तोंदिया दा टैम")
+    ("metazone" "Greenland_Eastern" "long" "generic" "पैलेी ग्रीनलैंड टैम")
+    ("metazone" "Greenland_Western" "long" "standard"
+     "पश्चिमी ग्रीनलैंड दा मानक टैम")
+    ("metazone" "Greenland_Western" "long" "daylight"
+     "पश्चिमी ग्रीनलैंड दी तोंदिया दा टैम")
+    ("metazone" "Greenland_Western" "long" "generic" "पश्चिमी ग्रीनलैंड टैम")
+    ("metazone" "Gulf" "long" "standard" "खाड़ी दा मानक टैम")
+    ("metazone" "Guyana" "long" "standard" "गुयाना दा टैम")
+    ("metazone" "Hawaii" "long" "standard" "हवाई–आल्यूशन दा मानक टैम")
+    ("metazone" "Hawaii_Aleutian" "long" "standard" "हवाई–आल्यूशन दा मानक टैम")
+    ("metazone" "Hawaii_Aleutian" "long" "daylight"
+     "हवाई–आल्यूशन दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "Hawaii_Aleutian" "long" "generic" "हवाई–आल्यूशन दा टैम")
+    ("metazone" "Hong_Kong" "long" "standard" "हाँग काँग दा मानक टैम")
+    ("metazone" "Hong_Kong" "long" "daylight" "हाँग काँग दी तोंदिया दा टैम")
+    ("metazone" "Hong_Kong" "long" "generic" "हाँग काँग दा टैम")
+    ("metazone" "Hovd" "long" "standard" "होव्ड दा मानक टैम")
+    ("metazone" "Hovd" "long" "daylight" "होव्ड दी तोंदिया दा टैम")
+    ("metazone" "Hovd" "long" "generic" "होव्ड दा टैम")
+    ("metazone" "India" "long" "standard" "भारते दा मानक टैम")
+    ("metazone" "Indian_Ocean" "long" "standard" "हिंद महासागर दा टैम")
+    ("metazone" "Indochina" "long" "standard" "इंडोचाइना दा टैम")
+    ("metazone" "Indonesia_Central" "long" "standard"
+     "बिचले इंडोनेशिया दा टैम")
+    ("metazone" "Indonesia_Eastern" "long" "standard"
+     "पैलेी इंडोनेशिया दा टैम")
+    ("metazone" "Indonesia_Western" "long" "standard"
+     "पश्चिमी इंडोनेशिया दा टैम")
+    ("metazone" "Iran" "long" "standard" "ईरान दा मानक टैम")
+    ("metazone" "Iran" "long" "daylight" "ईरान दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "Iran" "long" "generic" "ईरान दा टैम")
+    ("metazone" "Irish" "long" "daylight" "आइरिश दा मानक टैम")
+    ("metazone" "Irkutsk" "long" "standard" "इर्कुत्स्क दा मानक टैम")
+    ("metazone" "Irkutsk" "long" "daylight" "इर्कुत्स्क दी तोंदिया दा टैम")
+    ("metazone" "Irkutsk" "long" "generic" "इर्कुत्स्क दा टैम")
+    ("metazone" "Israel" "long" "standard" "इज़राइल दा मानक टैम")
+    ("metazone" "Israel" "long" "daylight"
+     "इज़राइल दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "Israel" "long" "generic" "इज़राइल दा टैम")
+    ("metazone" "Japan" "long" "standard" "जापाने दा मानक टैम")
+    ("metazone" "Japan" "long" "daylight" "जापाने दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "Japan" "long" "generic" "जापाने दा टैम")
+    ("metazone" "Kazakhstan_Eastern" "long" "standard"
+     "पैले कज़ाखस्तान दा टैम")
+    ("metazone" "Kazakhstan_Western" "long" "standard"
+     "पश्चिम कज़ाखस्तान दा टैम")
+    ("metazone" "Korea" "long" "standard" "कोरियाई दा मानक टैम")
+    ("metazone" "Korea" "long" "daylight" "कोरियाई दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "Korea" "long" "generic" "कोरियाई दा टैम")
+    ("metazone" "Kosrae" "long" "standard" "कोसराए दा टैम")
+    ("metazone" "Krasnoyarsk" "long" "standard" "क्रास्नोयार्स्क दा मानक टैम")
+    ("metazone" "Krasnoyarsk" "long" "daylight"
+     "क्रास्नोयार्स्क दी तोंदिया दा टैम")
+    ("metazone" "Krasnoyarsk" "long" "generic" "क्रास्नोयार्स्क दा टैम")
+    ("metazone" "Kyrgystan" "long" "standard" "किर्गिस्‍तान दा टैम")
+    ("metazone" "Line_Islands" "long" "standard" "लाइन टापुआं दे झुंडे दा टैम")
+    ("metazone" "Lord_Howe" "long" "standard" "लॉर्ड होवे दा मानक टैम")
+    ("metazone" "Lord_Howe" "long" "daylight"
+     "लॉर्ड होवे दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "Lord_Howe" "long" "generic" "लॉर्ड होवे दा टैम")
+    ("metazone" "Magadan" "long" "standard" "मागादान दा मानक टैम")
+    ("metazone" "Magadan" "long" "daylight" "मागादान दी तोंदिया दा टैम")
+    ("metazone" "Magadan" "long" "generic" "मागादान दा टैम")
+    ("metazone" "Malaysia" "long" "standard" "मलेशिया दा टैम")
+    ("metazone" "Maldives" "long" "standard" "मालदीव दा टैम")
+    ("metazone" "Marquesas" "long" "standard" "मार्केसस दा टैम")
+    ("metazone" "Marshall_Islands" "long" "standard"
+     "मार्शल टापुआं दे झुंडे दा टैम")
+    ("metazone" "Mauritius" "long" "standard" "मॉरीशस दा मानक टैम")
+    ("metazone" "Mauritius" "long" "daylight" "मॉरीशस दी तोंदिया दा टैम")
+    ("metazone" "Mauritius" "long" "generic" "मॉरीशस दा टैम")
+    ("metazone" "Mawson" "long" "standard" "माव्सन दा टैम")
+    ("metazone" "Mexico_Pacific" "long" "standard"
+     "मेक्सिकन प्रशांत दा मानक टैम")
+    ("metazone" "Mexico_Pacific" "long" "daylight"
+     "मेक्सिकन प्रशांत दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "Mexico_Pacific" "long" "generic" "मेक्सिकन प्रशांत दा टैम")
+    ("metazone" "Mongolia" "long" "standard" "उलान बटोर दा मानक टैम")
+    ("metazone" "Mongolia" "long" "daylight" "उलान बटोर दी तोंदिया दा टैम")
+    ("metazone" "Mongolia" "long" "generic" "उलान बटोर दा टैम")
+    ("metazone" "Moscow" "long" "standard" "मॉस्को दा मानक टैम")
+    ("metazone" "Moscow" "long" "daylight" "मॉस्को दि तोंदिया दा टैम")
+    ("metazone" "Moscow" "long" "generic" "मॉस्को दा टैम")
+    ("metazone" "Myanmar" "long" "standard" "म्यांमार दा टैम")
+    ("metazone" "Nauru" "long" "standard" "नौरू दा टैम")
+    ("metazone" "Nepal" "long" "standard" "नेपाल दा टैम")
+    ("metazone" "New_Caledonia" "long" "standard"
+     "न्यू कैलेडोनिया दा मानक टैम")
+    ("metazone" "New_Caledonia" "long" "daylight"
+     "न्यू कैलेडोनिया दी तोंदिया दा टैम")
+    ("metazone" "New_Caledonia" "long" "generic" "न्यू कैलेडोनिया दा टैम")
+    ("metazone" "New_Zealand" "long" "standard" "न्यूज़ीलैंड दा मानक टैम")
+    ("metazone" "New_Zealand" "long" "daylight"
+     "न्यूज़ीलैंड दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "New_Zealand" "long" "generic" "न्यूज़ीलैंड दा टैम")
+    ("metazone" "Newfoundland" "long" "standard" "न्यूफ़ाउंडलैंड दा मानक टैम")
+    ("metazone" "Newfoundland" "long" "daylight"
+     "न्यूफ़ाउंडलैंड दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "Newfoundland" "long" "generic" "न्यूफ़ाउंडलैंड दा टैम")
+    ("metazone" "Niue" "long" "standard" "नीयू दा टैम")
+    ("metazone" "Norfolk" "long" "standard" "नॉरफ़ॉक टापू दा मानक टैम")
+    ("metazone" "Norfolk" "long" "daylight"
+     "नॉरफ़ॉक टापू दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "Norfolk" "long" "generic" "नॉरफ़ॉक टापू दा टैम")
+    ("metazone" "Noronha" "long" "standard"
+     "फ़र्नांर्डो डे नोरोन्हा मानक दा टैम")
+    ("metazone" "Noronha" "long" "daylight"
+     "फ़र्नांर्डो डे नोरोन्हा दे तोंदिया दा टैम")
+    ("metazone" "Noronha" "long" "generic" "फ़र्नांर्डो डे नोरोन्हा दा टैम")
+    ("metazone" "Novosibirsk" "long" "standard" "नोवोसिबिर्स्क दा मानक टैम")
+    ("metazone" "Novosibirsk" "long" "daylight"
+     "नोवोसिबिर्स्क दी तोंदिया दा टैम")
+    ("metazone" "Novosibirsk" "long" "generic" "नोवोसिबिर्स्क दा टैम")
+    ("metazone" "Omsk" "long" "standard" "ओम्स्क दा मानक टैम")
+    ("metazone" "Omsk" "long" "daylight" "ओम्स्क दी तोंदिया दा टैम")
+    ("metazone" "Omsk" "long" "generic" "ओम्स्क दा टैम")
+    ("metazone" "Pakistan" "long" "standard" "पाकिस्ताने दा मानक टैम")
+    ("metazone" "Pakistan" "long" "daylight" "पाकिस्ताने दी तोंदिया दा टैम")
+    ("metazone" "Pakistan" "long" "generic" "पाकिस्ताने दा टैम")
+    ("metazone" "Palau" "long" "standard" "पलाउ दा टैम")
+    ("metazone" "Papua_New_Guinea" "long" "standard" "पापुआ न्यू गिनी दा टैम")
+    ("metazone" "Paraguay" "long" "standard" "पैराग्वे दा मानक टैम")
+    ("metazone" "Paraguay" "long" "daylight" "पैराग्वे दी तोंदिया दा टैम")
+    ("metazone" "Paraguay" "long" "generic" "पैराग्वे दा टैम")
+    ("metazone" "Peru" "long" "standard" "पेरू दा मानक टैम")
+    ("metazone" "Peru" "long" "daylight" "पेरू दी तोंदिया दा टैम")
+    ("metazone" "Peru" "long" "generic" "पेरू दा टैम")
+    ("metazone" "Philippines" "long" "standard" "फ़िलिपीन दा मानक टैम")
+    ("metazone" "Philippines" "long" "daylight" "फ़िलिपीन दी तोंदिया दा टैम")
+    ("metazone" "Philippines" "long" "generic" "फ़िलिपीन दा टैम")
+    ("metazone" "Phoenix_Islands" "long" "standard"
+     "फ़ीनिक्स टापुआं दे झुंडे दा टैम")
+    ("metazone" "Pierre_Miquelon" "long" "standard"
+     "सेंट पिएरे कने मिक्वेलान दा मानक टैम")
+    ("metazone" "Pierre_Miquelon" "long" "daylight"
+     "सेंट पिएरे कने मिक्वेलान दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "Pierre_Miquelon" "long" "generic"
+     "सेंट पिएरे कने मिक्वेलान दा टैम")
+    ("metazone" "Pitcairn" "long" "standard" "पिटकैर्न दा टैम")
+    ("metazone" "Ponape" "long" "standard" "पोनापे दा टैम")
+    ("metazone" "Pyongyang" "long" "standard" "प्योंगयांग दा टैम")
+    ("metazone" "Reunion" "long" "standard" "रीयूनियन दा टैम")
+    ("metazone" "Rothera" "long" "standard" "रोथेरा दा टैम")
+    ("metazone" "Sakhalin" "long" "standard" "सखालिन दा मानक टैम")
+    ("metazone" "Sakhalin" "long" "daylight" "सखालिन दी तोंदिया दा टैम")
+    ("metazone" "Sakhalin" "long" "generic" "सखालिन दा टैम")
+    ("metazone" "Samoa" "long" "standard" "समोआ दा मानक टैम")
+    ("metazone" "Seychelles" "long" "standard" "सेशेल्स दा टैम")
+    ("metazone" "Singapore" "long" "standard" "सिंगापुरे दा टैम")
+    ("metazone" "Solomon" "long" "standard" "सोलोमन टापुआं दे झुंडे दा टैम")
+    ("metazone" "South_Georgia" "long" "standard" "दखण जॉर्जिया दा टैम")
+    ("metazone" "Suriname" "long" "standard" "सूरीनामे दा टैम")
+    ("metazone" "Syowa" "long" "standard" "स्योवा दा टैम")
+    ("metazone" "Tahiti" "long" "standard" "ताहिती दा टैम")
+    ("metazone" "Taipei" "long" "standard" "ताइपे दा मानक टैम")
+    ("metazone" "Taipei" "long" "daylight" "ताइपे दे ध्याड़े दे उजाले दा टैम")
+    ("metazone" "Taipei" "long" "generic" "ताइपे दा टैम")
+    ("metazone" "Tajikistan" "long" "standard" "ताजिकिस्ताने दा टैम")
+    ("metazone" "Tokelau" "long" "standard" "टोकेलाऊ दा टैम")
+    ("metazone" "Tonga" "long" "standard" "टोंगा दा मानक टैम")
+    ("metazone" "Tonga" "long" "daylight" "टोंगा दी तोंदिया दा टैम")
+    ("metazone" "Tonga" "long" "generic" "टोंगा दा टैम")
+    ("metazone" "Truk" "long" "standard" "चुक दा टैम")
+    ("metazone" "Turkmenistan" "long" "standard" "तुर्कमेनिस्ताने दा मानक टैम")
+    ("metazone" "Turkmenistan" "long" "daylight"
+     "तुर्कमेनिस्ताने दी तोंदिया दा टैम")
+    ("metazone" "Turkmenistan" "long" "generic" "तुर्कमेनिस्तान दा टैम")
+    ("metazone" "Tuvalu" "long" "standard" "तुवालू दा टैम")
+    ("metazone" "Uruguay" "long" "standard" "उरुग्वे दा मानक टैम")
+    ("metazone" "Uruguay" "long" "daylight" "उरुग्वे दी तोंदिया दा टैम")
+    ("metazone" "Uruguay" "long" "generic" "उरुग्वे दा टैम")
+    ("metazone" "Uzbekistan" "long" "standard" "उज़्बेकिस्तान दा मानक टैम")
+    ("metazone" "Uzbekistan" "long" "daylight"
+     "उज़्बेकिस्तान दी तोंदिया दा टैम")
+    ("metazone" "Uzbekistan" "long" "generic" "उज़्बेकिस्तान दा टैम")
+    ("metazone" "Vanuatu" "long" "standard" "वनुआतू दा मानक टैम")
+    ("metazone" "Vanuatu" "long" "daylight" "वनुआतू दी तोंदिया दा टैम")
+    ("metazone" "Vanuatu" "long" "generic" "वनुआतू दा टैम")
+    ("metazone" "Venezuela" "long" "standard" "वेनेज़ुएला दा टैम")
+    ("metazone" "Vladivostok" "long" "standard" "व्लादिवोस्तोक दा मानक टैम")
+    ("metazone" "Vladivostok" "long" "daylight"
+     "व्लादिवोस्तोक दी तोंदिया दा टैम")
+    ("metazone" "Vladivostok" "long" "generic" "व्लादिवोस्तोक दा टैम")
+    ("metazone" "Volgograd" "long" "standard" "वोल्गोग्राड दा मानक टैम")
+    ("metazone" "Volgograd" "long" "daylight" "वोल्गोग्राड दी तोंदिया दा टैम")
+    ("metazone" "Volgograd" "long" "generic" "वोल्गोग्राड दा टैम")
+    ("metazone" "Vostok" "long" "standard" "वोस्तोक दा टैम")
+    ("metazone" "Wake" "long" "standard" "वेक टापू दा टैम")
+    ("metazone" "Wallis" "long" "standard" "वालिस कने फ़्यूचूना दा टैम")
+    ("metazone" "Yakutsk" "long" "standard" "याकुत्स्क दा मानक टैम")
+    ("metazone" "Yakutsk" "long" "daylight" "याकुत्स्क दी तोंदिया दा टैम")
+    ("metazone" "Yakutsk" "long" "generic" "याकुत्स्क दा टैम")
+    ("metazone" "Yekaterinburg" "long" "standard" "येकातेरिनबर्ग दा मानक टैम")
+    ("metazone" "Yekaterinburg" "long" "daylight"
+     "येकातेरिनबर्ग दी तोंदिया दा टैम")
+    ("metazone" "Yekaterinburg" "long" "generic" "येकातेरिनबर्ग दा टैम")
+    ("metazone" "Yukon" "long" "standard" "युकॉन टैम")))
+  ("field-name/era" "युग") ("field-name/year" "साल")
+  ("field-name/quarter" "तिन मीन्ने") ("field-name/quarter-narrow" "तरमाही")
+  ("field-name/month" "मीन्ना") ("field-name/week" "हफ्ता")
+  ("field-name/weekOfMonth" "मीन्ने दा हफ्ता")
+  ("field-name/weekOfMonth-short" "मीन्ने दा हफ्ता")
+  ("field-name/day" "ध्याड़ा") ("field-name/day-narrow" "दिन")
+  ("field-name/dayOfYear" "साल्ले दा ध्याड़ा")
+  ("field-name/dayOfYear-short" "साल्ले दा ध्याड़ा")
+  ("field-name/weekday" "हफ्ते दा ध्याड़ा")
+  ("field-name/weekdayOfMonth" "मीन्ने दा कम्मे आला ध्याड़ा")
+  ("field-name/dayperiod-short" "भ्/सं") ("field-name/dayperiod" "भ्यागा/संजा")
+  ("field-name/hour" "घंटा") ("field-name/hour-short" "घं॰")
+  ("field-name/minute" "मिंट") ("field-name/minute-short" "मि॰")
+  ("field-name/second" "सकिंट") ("field-name/second-short" "स॰")
+  ("field-name/zone" "टैम लाका") ("field-name/zone-short" "लाका")
+  ("gmtFormat" "ग्री॰ मै॰ टै॰{0}") ("calendar-skeleton/generic/Ed" "d E")
+  ("calendar-skeleton/generic/GyMd" "GGGGG d/M/y")
+  ("calendar-skeleton/generic/GyMMMd" "G d MMM y")
+  ("calendar-skeleton/generic/GyMMMEd" "G E, d MMM y")
+  ("calendar-skeleton/generic/M" "M") ("calendar-skeleton/generic/Md" "d/M")
+  ("calendar-skeleton/generic/MEd" "E, d/M")
+  ("calendar-skeleton/generic/MMM" "MMM")
+  ("calendar-skeleton/generic/MMMd" "d MMM")
+  ("calendar-skeleton/generic/MMMEd" "E, d MMM")
+  ("calendar-skeleton/generic/yyyyM" "GGGGG M/y")
+  ("calendar-skeleton/generic/yyyyMd" "G d/M/y")
+  ("calendar-skeleton/generic/yyyyMEd" "G E, d/M/y")
+  ("calendar-skeleton/generic/yyyyMMM" "G MMM y")
+  ("calendar-skeleton/generic/yyyyMMMd" "G d MMM y")
+  ("calendar-skeleton/generic/yyyyMMMEd" "G E, d MMM y")
+  ("calendar-skeleton/generic/yyyyQQQ" "QQQ G y")
+  ("calendar-skeleton/generic/yyyyQQQQ" "QQQQ G y") ("skeleton/Bh" "B h")
+  ("skeleton/Bhm" "B h:mm") ("skeleton/Bhms" "B h:mm:ss")
+  ("skeleton/EBhm" "E B h:mm") ("skeleton/EBhms" "E B h:mm:ss")
+  ("skeleton/Ed" "E d") ("skeleton/Gy" "y G") ("skeleton/GyMd" "d/M/y G")
+  ("skeleton/GyMMM" "MMM G y") ("skeleton/GyMMMd" "d MMM y G")
+  ("skeleton/GyMMMEd" "E, d MMM y G") ("skeleton/Md" "d/M")
+  ("skeleton/MEd" "E, d/M") ("skeleton/MMMd" "d MMM")
+  ("skeleton/MMMEd" "E, d MMM") ("skeleton/MMMMd" "d MMMM")
+  ("skeleton/MMMMW" "MMMM दा सप्ताह W") ("skeleton/yM" "M/y")
+  ("skeleton/yMd" "d/M/y") ("skeleton/yMEd" "E, d/M/y")
+  ("skeleton/yMMM" "MMM y") ("skeleton/yMMMd" "d MMM y")
+  ("skeleton/yMMMEd" "E, d MMM y") ("skeleton/yMMMM" "MMMM y")
+  ("skeleton/yQQQ" "QQQ y") ("skeleton/yQQQQ" "QQQQ y")
+  ("skeleton/yw" "Y दा सप्ताह w"))
+ (CALENDARS
+  (INDIAN
+   (MONTHS
+    (FORMAT
+     (WIDE
+      (DEFAULT (12 . "फगण") (11 . "माहग") (10 . "पोह") (9 . "मगैर")
+       (8 . "कत्तक") (7 . "अस्सु") (6 . "भादों") (5 . "सौण") (4 . "हाड़")
+       (3 . "जेठ") (2 . "बसाख") (1 . "चैतर")))))
+   (ERAS (ABBREVIATED (DEFAULT (0 . "सक")))))
+  (GREGORIAN
+   (MONTHS
+    (STAND-ALONE
+     (NARROW
+      (DEFAULT (12 . "दि") (11 . "न") (10 . "अ") (9 . "सि") (8 . "अ")
+       (7 . "जु") (6 . "जू") (5 . "म") (4 . "अ") (3 . "मा") (2 . "फ़")
+       (1 . "ज"))))
+    (FORMAT
+     (WIDE
+      (DEFAULT (12 . "दिसंबर") (11 . "नवंबर") (10 . "अक्तूबर") (9 . "सितंबर")
+       (8 . "अगस्त") (7 . "जुलाई") (6 . "जून") (5 . "मई") (4 . "अप्रैल")
+       (3 . "मार्च") (2 . "फ़रवरी") (1 . "जनवरी")))
+     (ABBREVIATED
+      (DEFAULT (12 . "दिस॰") (11 . "नव॰") (10 . "अक्तू॰") (9 . "सित॰")
+       (8 . "अग॰") (7 . "जुल॰") (6 . "जून") (5 . "मई") (4 . "अप्रैल")
+       (3 . "मार्च") (2 . "फ़र॰") (1 . "जन॰")))))
+   (DAYS
+    (STAND-ALONE
+     (NARROW
+      (DEFAULT (SAT . "श") (FRI . "शु") (THU . "वी") (WED . "बु") (TUE . "मं")
+       (MON . "सो") (SUN . "त"))))
+    (FORMAT
+     (WIDE
+      (DEFAULT (SAT . "शनिच्चरवार") (FRI . "शुक्करवार") (THU . "वीरवार")
+       (WED . "बुधवार") (TUE . "मंगलवार") (MON . "सोआर") (SUN . "तोआर")))
+     (SHORT
+      (DEFAULT (SAT . "श") (FRI . "शु") (THU . "वी") (WED . "बु") (TUE . "मं")
+       (MON . "सो") (SUN . "त")))
+     (ABBREVIATED
+      (DEFAULT (SAT . "शनि") (FRI . "शुक्कर") (THU . "वीर") (WED . "बुध")
+       (TUE . "मंगल") (MON . "सोआर") (SUN . "तोआर")))))
+   (QUARTERS
+    (FORMAT
+     (WIDE
+      (DEFAULT (4 . "चौथे तिन मीन्ने") (3 . "तीजे तिन मीन्ने")
+       (2 . "दूजे तिन मीन्ने") (1 . "पैले तिन मीन्ने")))
+     (ABBREVIATED (DEFAULT (4 . "ति4") (3 . "ति3") (2 . "ति2") (1 . "ति1")))))
+   (DAY-PERIODS
+    (FORMAT (ABBREVIATED (DEFAULT (PM . "दपेहरा/संजा") (AM . "भ्यागा")))))
+   (ERAS
+    (ABBREVIATED (VARIANT (1 . "ईसवी"))
+     (DEFAULT (1 . "ईस्वी") (0 . "ईसा-पैले")))
+    (WIDE (DEFAULT (1 . "ईसवी सन")) (VARIANT (0 . "ईसवी ते पैले"))))
+   (DATE-FORMATS (SHORT (PATTERN . "d/M/yy")) (MEDIUM (PATTERN . "d MMM y"))
+    (LONG (PATTERN . "d MMMM y")) (FULL (PATTERN . "EEEE, d MMMM y")))
+   (TIME-FORMATS (SHORT (PATTERN . "h:mm a")) (MEDIUM (PATTERN . "h:mm:ss a"))
+    (LONG (PATTERN . "h:mm:ss a z")) (FULL (PATTERN . "h:mm:ss a zzzz")))
+   (DATETIME-FORMATS (SHORT (PATTERN . "{1}, {0}"))
+    (MEDIUM (PATTERN . "{1}, {0}")) (LONG (PATTERN . "{1}, {0}"))
+    (FULL (PATTERN . "{1}, {0}"))))
+  (GENERIC
+   (DATE-FORMATS (SHORT (PATTERN . "G d/M/y")) (MEDIUM (PATTERN . "G d MMM y"))
+    (LONG (PATTERN . "G d MMMM y")) (FULL (PATTERN . "G EEEE, d MMMM y")))
+   (DATETIME-FORMATS (SHORT (PATTERN . "{1}, {0}"))
+    (MEDIUM (PATTERN . "{1}, {0}")) (LONG (PATTERN . "{1}, {0}"))
+    (FULL (PATTERN . "{1}, {0}"))))))

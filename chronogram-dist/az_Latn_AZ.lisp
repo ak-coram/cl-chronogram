@@ -1,0 +1,1 @@
+((LANGUAGE . "az") (:FORMATTER-DATA) (SCRIPT . "Latn") (TERRITORY . "AZ"))

@@ -1,0 +1,1 @@
+((LANGUAGE . "ki") (:FORMATTER-DATA) (TERRITORY . "KE"))

@@ -1,0 +1,1 @@
+((LANGUAGE . "mg") (:FORMATTER-DATA) (TERRITORY . "MG"))

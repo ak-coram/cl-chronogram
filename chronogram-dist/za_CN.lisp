@@ -1,0 +1,1 @@
+((LANGUAGE . "za") (:FORMATTER-DATA) (TERRITORY . "CN"))

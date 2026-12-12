@@ -1,0 +1,1 @@
+((LANGUAGE . "lo") (:FORMATTER-DATA) (TERRITORY . "LA"))

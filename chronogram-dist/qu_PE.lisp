@@ -1,0 +1,1 @@
+((LANGUAGE . "qu") (:FORMATTER-DATA) (TERRITORY . "PE"))

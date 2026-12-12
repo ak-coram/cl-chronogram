@@ -1,0 +1,1 @@
+((LANGUAGE . "sg") (:FORMATTER-DATA) (TERRITORY . "CF"))

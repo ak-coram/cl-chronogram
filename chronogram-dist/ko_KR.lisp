@@ -1,0 +1,1 @@
+((LANGUAGE . "ko") (:FORMATTER-DATA) (TERRITORY . "KR"))

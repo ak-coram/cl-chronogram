@@ -1,0 +1,1 @@
+((LANGUAGE . "sd") (:FORMATTER-DATA) (SCRIPT . "Deva") (TERRITORY . "IN"))

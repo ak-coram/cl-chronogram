@@ -1,0 +1,32 @@
+((LANGUAGE . "en")
+ (:FORMATTER-DATA
+  ("zone-names"
+   (("metazone" "Africa_Central" "short" "standard" "CAT")
+    ("metazone" "Africa_Eastern" "short" "standard" "EAT")
+    ("metazone" "Africa_Southern" "short" "standard" "SAST")
+    ("metazone" "Africa_Western" "short" "standard" "WAT")
+    ("metazone" "Africa_Western" "short" "daylight" "WAST")
+    ("metazone" "Africa_Western" "short" "generic" "WAT")))
+  ("calendar-skeleton/generic/GyMMMd" "dd MMM y G")
+  ("calendar-skeleton/generic/GyMMMEd" "E, dd MMM y G")
+  ("calendar-skeleton/generic/MMdd" "dd/MM")
+  ("calendar-skeleton/generic/MMMd" "dd MMM")
+  ("calendar-skeleton/generic/MMMEd" "E, dd MMM")
+  ("calendar-skeleton/generic/yyyyM" "MM/y G")
+  ("calendar-skeleton/generic/yyyyMd" "dd/MM/y G")
+  ("calendar-skeleton/generic/yyyyMEd" "E, dd/MM/y G")
+  ("calendar-skeleton/generic/yyyyMMMd" "dd MMM y G")
+  ("calendar-skeleton/generic/yyyyMMMEd" "E, dd MMM y G")
+  ("skeleton/GyMMMd" "dd MMM y G") ("skeleton/GyMMMEd" "E, dd MMM y G")
+  ("skeleton/MMMd" "dd MMM") ("skeleton/MMMEd" "E, dd MMM")
+  ("skeleton/yMMMd" "dd MMM y") ("skeleton/yMMMEd" "E, dd MMM y"))
+ (TERRITORY . "BW")
+ (CALENDARS
+  (GREGORIAN
+   (DATE-FORMATS (SHORT (PATTERN . "dd/MM/yy")) (MEDIUM (PATTERN . "dd MMM y"))
+    (LONG (PATTERN . "dd MMMM y")) (FULL (PATTERN . "EEEE, dd MMMM y")))
+   (TIME-FORMATS (SHORT (PATTERN . "HH:mm")) (MEDIUM (PATTERN . "HH:mm:ss"))
+    (LONG (PATTERN . "HH:mm:ss z")) (FULL (PATTERN . "HH:mm:ss zzzz"))))
+  (GENERIC
+   (DATE-FORMATS (MEDIUM (PATTERN . "dd MMM y G"))
+    (LONG (PATTERN . "dd MMMM y G")) (FULL (PATTERN . "EEEE, dd MMMM y G"))))))

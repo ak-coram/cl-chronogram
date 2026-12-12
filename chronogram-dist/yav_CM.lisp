@@ -1,0 +1,1 @@
+((LANGUAGE . "yav") (:FORMATTER-DATA) (TERRITORY . "CM"))

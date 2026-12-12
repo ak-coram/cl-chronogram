@@ -1,0 +1,1 @@
+((LANGUAGE . "kab") (:FORMATTER-DATA) (TERRITORY . "DZ"))

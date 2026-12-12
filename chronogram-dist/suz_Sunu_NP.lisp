@@ -1,0 +1,1 @@
+((LANGUAGE . "suz") (:FORMATTER-DATA) (SCRIPT . "Sunu") (TERRITORY . "NP"))

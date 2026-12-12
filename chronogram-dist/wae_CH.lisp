@@ -1,0 +1,1 @@
+((LANGUAGE . "wae") (:FORMATTER-DATA) (TERRITORY . "CH"))

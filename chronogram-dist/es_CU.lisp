@@ -1,0 +1,1 @@
+((LANGUAGE . "es") (:FORMATTER-DATA) (TERRITORY . "CU"))

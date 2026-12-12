@@ -1,0 +1,1 @@
+((LANGUAGE . "gd") (:FORMATTER-DATA) (TERRITORY . "GB"))

@@ -1,0 +1,1 @@
+((LANGUAGE . "yi") (:FORMATTER-DATA) (TERRITORY . "UA"))

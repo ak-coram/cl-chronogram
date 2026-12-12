@@ -1,0 +1,1 @@
+((LANGUAGE . "kw") (:FORMATTER-DATA) (TERRITORY . "GB"))

@@ -1,0 +1,1 @@
+((LANGUAGE . "ta") (:FORMATTER-DATA) (TERRITORY . "IN"))

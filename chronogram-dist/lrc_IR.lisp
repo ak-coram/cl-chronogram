@@ -1,0 +1,1 @@
+((LANGUAGE . "lrc") (:FORMATTER-DATA) (TERRITORY . "IR"))

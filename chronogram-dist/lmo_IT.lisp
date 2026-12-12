@@ -1,0 +1,1 @@
+((LANGUAGE . "lmo") (:FORMATTER-DATA) (TERRITORY . "IT"))

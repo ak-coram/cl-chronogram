@@ -1,0 +1,1 @@
+((LANGUAGE . "saq") (:FORMATTER-DATA) (TERRITORY . "KE"))

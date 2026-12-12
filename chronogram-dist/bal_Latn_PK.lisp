@@ -1,0 +1,1 @@
+((LANGUAGE . "bal") (:FORMATTER-DATA) (SCRIPT . "Latn") (TERRITORY . "PK"))

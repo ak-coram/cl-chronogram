@@ -1,0 +1,1 @@
+((LANGUAGE . "sr") (:FORMATTER-DATA) (SCRIPT . "Latn") (TERRITORY . "RS"))

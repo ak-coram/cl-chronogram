@@ -1,0 +1,1 @@
+((LANGUAGE . "tg") (:FORMATTER-DATA) (TERRITORY . "TJ"))

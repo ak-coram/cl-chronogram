@@ -1,0 +1,1 @@
+((LANGUAGE . "kkj") (:FORMATTER-DATA) (TERRITORY . "CM"))

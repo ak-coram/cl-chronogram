@@ -1,0 +1,1 @@
+((LANGUAGE . "guz") (:FORMATTER-DATA) (TERRITORY . "KE"))

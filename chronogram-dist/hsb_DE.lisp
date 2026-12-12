@@ -1,0 +1,1 @@
+((LANGUAGE . "hsb") (:FORMATTER-DATA) (TERRITORY . "DE"))

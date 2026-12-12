@@ -1,0 +1,1 @@
+((LANGUAGE . "ru") (:FORMATTER-DATA) (TERRITORY . "RU"))

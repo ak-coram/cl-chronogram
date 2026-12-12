@@ -1,0 +1,1 @@
+((LANGUAGE . "lb") (:FORMATTER-DATA) (TERRITORY . "LU"))

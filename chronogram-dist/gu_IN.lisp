@@ -1,0 +1,1 @@
+((LANGUAGE . "gu") (:FORMATTER-DATA) (TERRITORY . "IN"))

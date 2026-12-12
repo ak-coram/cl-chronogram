@@ -1,0 +1,8 @@
+((LANGUAGE . "sw")
+ (:FORMATTER-DATA ("number-symbol/latn/decimal" ",")
+  ("field-name/era" "Wakati") ("field-name/week" "Juma")
+  ("field-name/weekday" "Siku ya juma") ("field-name/dayperiod" "Muda wa siku")
+  ("field-name/zone" "Majira ya saa")
+  ("calendar-skeleton/generic/MMMEd" "E d MMM")
+  ("calendar-skeleton/generic/ms" "m:ss"))
+ (TERRITORY . "CD") (CALENDARS (GENERIC)))

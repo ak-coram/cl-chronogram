@@ -1,0 +1,1 @@
+((LANGUAGE . "quc") (:FORMATTER-DATA) (TERRITORY . "GT"))

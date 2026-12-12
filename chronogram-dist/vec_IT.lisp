@@ -1,0 +1,1 @@
+((LANGUAGE . "vec") (:FORMATTER-DATA) (TERRITORY . "IT"))

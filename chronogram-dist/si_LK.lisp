@@ -1,0 +1,1 @@
+((LANGUAGE . "si") (:FORMATTER-DATA) (TERRITORY . "LK"))

@@ -1,0 +1,1 @@
+((LANGUAGE . "shi") (:FORMATTER-DATA) (SCRIPT . "Tfng") (TERRITORY . "MA"))

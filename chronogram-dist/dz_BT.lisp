@@ -1,0 +1,1 @@
+((LANGUAGE . "dz") (:FORMATTER-DATA) (TERRITORY . "BT"))

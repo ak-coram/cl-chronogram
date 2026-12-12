@@ -1,0 +1,1 @@
+((LANGUAGE . "lkt") (:FORMATTER-DATA) (TERRITORY . "US"))

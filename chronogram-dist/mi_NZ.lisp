@@ -1,0 +1,1 @@
+((LANGUAGE . "mi") (:FORMATTER-DATA) (TERRITORY . "NZ"))

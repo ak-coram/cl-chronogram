@@ -1,0 +1,1 @@
+((LANGUAGE . "bs") (:FORMATTER-DATA) (SCRIPT . "Cyrl") (TERRITORY . "BA"))

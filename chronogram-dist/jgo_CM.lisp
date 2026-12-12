@@ -1,0 +1,1 @@
+((LANGUAGE . "jgo") (:FORMATTER-DATA) (TERRITORY . "CM"))

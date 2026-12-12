@@ -1,0 +1,1 @@
+((LANGUAGE . "de") (:FORMATTER-DATA) (TERRITORY . "DE"))

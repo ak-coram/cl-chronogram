@@ -1,0 +1,1 @@
+((LANGUAGE . "vmw") (:FORMATTER-DATA) (TERRITORY . "MZ"))

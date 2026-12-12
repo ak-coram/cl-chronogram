@@ -1,0 +1,1 @@
+((LANGUAGE . "zh") (:FORMATTER-DATA) (SCRIPT . "Hant") (TERRITORY . "TW"))

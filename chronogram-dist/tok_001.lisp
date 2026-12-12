@@ -1,0 +1,1 @@
+((LANGUAGE . "tok") (:FORMATTER-DATA) (TERRITORY . "001"))

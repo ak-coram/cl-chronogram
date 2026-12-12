@@ -1,0 +1,1 @@
+((LANGUAGE . "kok") (:FORMATTER-DATA) (SCRIPT . "Latn") (TERRITORY . "IN"))

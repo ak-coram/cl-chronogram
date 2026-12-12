@@ -1,0 +1,1 @@
+((LANGUAGE . "nyn") (:FORMATTER-DATA) (TERRITORY . "UG"))

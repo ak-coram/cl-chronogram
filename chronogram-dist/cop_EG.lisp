@@ -1,0 +1,1 @@
+((LANGUAGE . "cop") (:FORMATTER-DATA) (TERRITORY . "EG"))

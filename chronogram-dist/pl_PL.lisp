@@ -1,0 +1,1 @@
+((LANGUAGE . "pl") (:FORMATTER-DATA) (TERRITORY . "PL"))

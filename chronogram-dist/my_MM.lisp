@@ -1,0 +1,1 @@
+((LANGUAGE . "my") (:FORMATTER-DATA) (TERRITORY . "MM"))

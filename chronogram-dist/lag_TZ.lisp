@@ -1,0 +1,1 @@
+((LANGUAGE . "lag") (:FORMATTER-DATA) (TERRITORY . "TZ"))

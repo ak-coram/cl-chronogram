@@ -1,0 +1,1 @@
+((LANGUAGE . "fa") (:FORMATTER-DATA) (TERRITORY . "IR"))

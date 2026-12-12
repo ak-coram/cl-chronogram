@@ -1,0 +1,1 @@
+((LANGUAGE . "uk") (:FORMATTER-DATA) (TERRITORY . "UA"))

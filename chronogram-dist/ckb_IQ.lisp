@@ -1,0 +1,1 @@
+((LANGUAGE . "ckb") (:FORMATTER-DATA) (TERRITORY . "IQ"))

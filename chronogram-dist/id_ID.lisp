@@ -1,0 +1,1 @@
+((LANGUAGE . "id") (:FORMATTER-DATA) (TERRITORY . "ID"))

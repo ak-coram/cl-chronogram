@@ -1,0 +1,1 @@
+((LANGUAGE . "ksf") (:FORMATTER-DATA) (TERRITORY . "CM"))

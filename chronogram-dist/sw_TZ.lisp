@@ -1,0 +1,1 @@
+((LANGUAGE . "sw") (:FORMATTER-DATA) (TERRITORY . "TZ"))

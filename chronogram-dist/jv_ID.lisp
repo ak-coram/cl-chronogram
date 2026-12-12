@@ -1,0 +1,1 @@
+((LANGUAGE . "jv") (:FORMATTER-DATA) (TERRITORY . "ID"))

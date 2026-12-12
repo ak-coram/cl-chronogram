@@ -1,0 +1,1 @@
+((LANGUAGE . "bn") (:FORMATTER-DATA) (TERRITORY . "BD"))

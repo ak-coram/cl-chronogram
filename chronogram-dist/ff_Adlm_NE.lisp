@@ -1,0 +1,1 @@
+((LANGUAGE . "ff") (:FORMATTER-DATA) (SCRIPT . "Adlm") (TERRITORY . "NE"))
